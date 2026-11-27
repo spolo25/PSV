@@ -1,0 +1,294 @@
+/* ================================================================== */
+/* HEADER — Paleta oficial PSV                                         */
+/* ================================================================== */
+:root {
+  --header-h: 100px;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: var(--header-h);
+  background: #ffffff;
+  z-index: 1000;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.header-container {
+  position: relative;
+  width: 90%;
+  max-width: 1400px;
+  height: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ---------- Logo ---------- */
+.logo {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  margin-right: 24px;
+  text-decoration: none;
+}
+
+.logo img {
+  display: block;
+  height: 64px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* ---------- Menú ---------- */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 38px;
+}
+
+.nav a {
+  position: relative;
+  color: #1b2c5e;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  white-space: nowrap; /* ningún link se parte en dos líneas */
+  transition: color 0.25s ease;
+}
+
+/* Rayita debajo: al pasar el mouse y en la página actual */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -10px;
+  width: 0;
+  height: 2px;
+  background: #4f8cb9;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: #4f8cb9;
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  width: 100%;
+}
+
+/* ---------- Botón CONTÁCTANOS: siempre azul y destacado ---------- */
+.nav .nav-etica,
+.nav .nav-etica:focus,
+.nav .nav-etica:active,
+.nav .nav-etica.active {
+  display: inline-flex;
+  align-items: center;
+  padding: 15px 26px;
+  border: 0;
+  border-radius: 2px;
+  background: #253c7f;
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow: 0 8px 20px rgba(37, 60, 127, 0.28);
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nav .nav-etica:hover {
+  background: #1b2c5e;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(37, 60, 127, 0.36);
+}
+
+.nav .nav-etica::after {
+  display: none;
+}
+
+/* ---------- Selector de idioma: pequeño y discreto ---------- */
+.idioma {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: -14px; /* más cerca del botón de contacto */
+}
+
+.idioma button {
+  position: relative;
+  padding: 6px 7px;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  color: #9aa3ad;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+/* Separador entre ES y EN */
+.idioma button + button::before {
+  content: "";
+  position: absolute;
+  left: -1px;
+  top: 30%;
+  bottom: 30%;
+  width: 1px;
+  background: #d5dae0;
+}
+
+.idioma button:hover {
+  color: #253c7f;
+}
+
+.idioma button.is-activo {
+  color: #253c7f;
+  font-weight: 700;
+}
+
+/* Rayita debajo del idioma activo */
+.idioma button.is-activo::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  bottom: 1px;
+  height: 2px;
+  background: #4f8cb9;
+}
+
+.idioma button:focus-visible {
+  outline: 2px solid #4f8cb9;
+  outline-offset: 2px;
+}
+
+/* ---------- Botón ☰ (oculto en computadora) ---------- */
+.menu-button {
+  display: none;
+}
+
+/* ---------- Logo un poco más a la izquierda (solo computadora) ---------- */
+@media (min-width: 1151px) {
+  .logo {
+    margin-left: -60px; /* 👉 más número = más a la izquierda */
+  }
+}
+
+/* ---------- Pantallas medianas ---------- */
+@media (max-width: 1150px) {
+  .nav {
+    gap: 22px;
+  }
+
+  .nav a {
+    font-size: 13px;
+  }
+
+  .logo img {
+    height: 54px;
+  }
+
+  .nav .nav-etica {
+    padding: 12px 18px;
+  }
+}
+
+/* ---------- Celular ---------- */
+@media (max-width: 900px) {
+  :root {
+    --header-h: 80px;
+  }
+
+  .logo {
+    margin-left: 0;
+  }
+
+  .logo img {
+    height: 48px;
+  }
+
+  .menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 1.5px solid #253c7f;
+    border-radius: 2px;
+    background: #ffffff;
+    color: #253c7f;
+    font-size: 1.4rem;
+    cursor: pointer;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .nav.is-open {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: absolute;
+    top: 100%;
+    left: -6%;
+    right: -6%;
+    z-index: 50;
+    gap: 0;
+    padding: 8px 24px 24px;
+    background: #ffffff;
+    box-shadow: 0 16px 32px rgba(27, 44, 94, 0.12);
+  }
+
+  .nav.is-open a {
+    padding: 16px 0;
+    font-size: 15px;
+    border-bottom: 1px solid #f4f4f4;
+  }
+
+  .nav.is-open a::after {
+    display: none;
+  }
+
+  .nav.is-open .nav-etica {
+    justify-content: center;
+    margin-top: 16px;
+    padding: 16px;
+  }
+
+  .nav.is-open .idioma {
+    justify-content: center;
+    margin: 16px 0 0;
+  }
+
+  .nav.is-open .idioma button {
+    font-size: 0.85rem;
+    padding: 8px 12px;
+  }
+}
+/* ===== Logo más grande ===== */
+.header .logo img {
+  height: 120px; /* 👉 antes 64px: sube o baja este número */
+  width: auto;
+}
+
+/* Pantallas medianas */
+@media (max-width: 1150px) {
+  .header .logo img {
+    height: 70 px; /* antes 54px */
+  }
+}
+
+/* Celular */
+@media (max-width: 900px) {
+  .header .logo img {
+    height: 70px; /* antes 48px */
+  }
+}

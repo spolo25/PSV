@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "inicio": "HOME",
+    "nosotros": "ABOUT US",
+    "soluciones": "SOLUTIONS",
+    "proyectos": "PROJECTS",
+    "publicaciones": "PUBLICATIONS",
+    "lineaEtica": "ETHICS LINE",
+    "contacto": "CONTACT US: +51 1 372 1145",
+    "abrirMenu": "Open menu",
+    "cerrarMenu": "Close menu"
+  },
+  "clientes": {
+    "kicker": "Our clients",
+    "titulo": "Companies that trust"
+  }
+}

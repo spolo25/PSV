@@ -1,0 +1,218 @@
+
+.psv-page {
+  min-height: 70vh;
+  color: #183047;
+  background: #fff;
+}
+
+.psv-page-hero {
+  padding: 120px 8% 85px;
+  background: #f1f5f8;
+  border-bottom: 1px solid #e0e8ee;
+}
+
+.psv-eyebrow {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #0089ad;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+}
+
+.psv-page-hero h1 {
+  max-width: 850px;
+  margin: 0 0 20px;
+  color: #12304a;
+  font-size: clamp(2.3rem, 5vw, 4.5rem);
+  line-height: 1.08;
+}
+
+.psv-page-hero p {
+  max-width: 720px;
+  color: #5c6e7d;
+  font-size: 1.08rem;
+  line-height: 1.8;
+}
+
+.psv-page-content {
+  width: min(1180px, 84%);
+  margin: 0 auto;
+  padding: 80px 0;
+}
+
+.psv-page-content h2 {
+  color: #12304a;
+  font-size: clamp(1.6rem, 3vw, 2.4rem);
+}
+
+.psv-page-content p {
+  color: #607080;
+  line-height: 1.8;
+}
+
+.psv-page-image img {
+  display: block;
+  width: 100%;
+  max-height: 440px;
+  object-fit: cover;
+}
+
+.psv-page-content:has(.psv-page-image) {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+}
+
+.psv-values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 28px 0;
+  color: #183047;
+  font-weight: 700;
+}
+
+.psv-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px 22px;
+  border: 0;
+  background: #087fa3;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.psv-button:hover {
+  background: #075d7a;
+}
+
+.psv-solutions-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.psv-service-item {
+  padding: 32px;
+  border: 1px solid #e0e8ee;
+  background: #fff;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.psv-service-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 15px 35px #17334b12;
+}
+
+.psv-service-item h2 {
+  font-size: 1.5rem;
+}
+
+.psv-service-item a,
+.psv-publication-card a {
+  color: #087fa3;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.psv-news-list {
+  display: grid;
+  gap: 30px;
+}
+
+.psv-publication-card {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.9fr) 1.1fr;
+  gap: 32px;
+  align-items: center;
+  padding-bottom: 30px;
+  border-bottom: 1px solid #e0e8ee;
+}
+
+.psv-publication-card img {
+  width: 100%;
+  height: 270px;
+  object-fit: cover;
+}
+
+.psv-publication-card h2 {
+  font-size: 1.7rem;
+}
+
+.psv-contact-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  align-items: start;
+  gap: 60px;
+}
+
+.psv-contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.psv-contact-form label {
+  margin-top: 8px;
+  color: #183047;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.psv-contact-form input,
+.psv-contact-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 14px 15px;
+  border: 1px solid #d5dfe7;
+  border-radius: 2px;
+  background: #fff;
+  color: #183047;
+  font: inherit;
+}
+
+.psv-contact-form input:focus,
+.psv-contact-form textarea:focus {
+  outline: 2px solid #087fa355;
+  border-color: #087fa3;
+}
+
+.psv-contact-form textarea {
+  resize: vertical;
+}
+
+.psv-contact-form small {
+  color: #70808e;
+  line-height: 1.6;
+}
+
+@media (max-width: 760px) {
+  .psv-page-hero {
+    padding: 90px 7% 60px;
+  }
+
+  .psv-page-content {
+    width: 86%;
+    padding: 55px 0;
+  }
+
+  .psv-page-content:has(.psv-page-image),
+  .psv-solutions-list,
+  .psv-publication-card,
+  .psv-contact-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .psv-publication-card img {
+    height: 230px;
+  }
+}

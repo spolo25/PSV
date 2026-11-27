@@ -1,0 +1,17 @@
+{
+  "nav": {
+    "inicio": "INICIO",
+    "nosotros": "NOSOTROS",
+    "soluciones": "SOLUCIONES",
+    "proyectos": "PROYECTOS",
+    "publicaciones": "PUBLICACIONES",
+    "lineaEtica": "LÍNEA ÉTICA",
+    "contacto": "CONTÁCTANOS: (01) 372 1145",
+    "abrirMenu": "Abrir menú",
+    "cerrarMenu": "Cerrar menú"
+  },
+  "clientes": {
+    "kicker": "Nuestros clientes",
+    "titulo": "Empresas que confían en"
+  }
+}
