@@ -70,19 +70,26 @@ const ENLACE =
   "M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1";
 
 /* ------------------------------------------------------------------ */
-/* ESTILOS                                                             */
+/* ESTILOS — Fondo blanco · Gris #575756 · Montserrat                  */
 /* ------------------------------------------------------------------ */
 const ESTILOS = `
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 .det-page {
   --psv-azul: #253c7f;
   --psv-azul-medio: #354080;
   --psv-celeste: #4f8cb9;
   --psv-celeste-claro: #c0d3e9;
-  --psv-gris: #777776;
-  --psv-fondo: #f2f5fa;
-  --psv-texto: #3f4350;
-  --psv-borde: #e3e8f1;
+  --psv-gris: #575756;
+  --psv-fondo: #ffffff;
+  --psv-texto: #575756;
+  --psv-borde: #e3e3e3;
+  --psv-fuente: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
   padding-bottom: 110px;
+  background: #ffffff;
+  color: var(--psv-texto);
+  font-family: var(--psv-fuente);
 }
 
 .det-container {
@@ -102,10 +109,15 @@ const ESTILOS = `
   stroke-linejoin: round;
 }
 
-/* ---------- Encabezado ---------- */
+/* ---------- Encabezado (fondo blanco con cuadrícula suave) ---------- */
 .det-hero {
-  background: var(--psv-fondo);
   padding: 64px 0 170px;
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(rgba(37, 60, 127, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 60, 127, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+  border-bottom: 1px solid var(--psv-borde);
 }
 
 .det-migas {
@@ -152,7 +164,7 @@ const ESTILOS = `
   align-items: center;
   gap: 8px;
   padding: 8px 14px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--psv-azul);
   background: #fff;
@@ -168,24 +180,25 @@ const ESTILOS = `
 }
 
 .det-fecha {
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--psv-celeste);
 }
 
 .det-hero h1 {
   margin: 0 0 22px;
-  font-size: clamp(36px, 4.6vw, 60px);
-  line-height: 1.05;
-  font-weight: 700;
+  font-family: var(--psv-fuente);
+  font-size: clamp(30px, 4vw, 50px);
+  line-height: 1.1;
+  font-weight: 800;
   color: var(--psv-azul);
 }
 
 .det-entrada {
   max-width: 62ch;
   margin: 0;
-  font-size: 19px;
-  line-height: 1.65;
+  font-size: 17px;
+  line-height: 1.75;
   color: var(--psv-texto);
 }
 
@@ -225,9 +238,10 @@ const ESTILOS = `
 .det-lateral-titulo {
   display: block;
   margin-bottom: 14px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.06em;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
   color: var(--psv-gris);
 }
 
@@ -249,7 +263,7 @@ const ESTILOS = `
   box-sizing: border-box;
   padding: 11px 14px;
   font: inherit;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--psv-azul);
   text-decoration: none;
@@ -262,7 +276,7 @@ const ESTILOS = `
 .det-compartir a:hover,
 .det-compartir button:hover {
   border-color: var(--psv-celeste);
-  background: var(--psv-fondo);
+  background: rgba(192, 211, 233, 0.25);
 }
 
 .det-compartir .det-svg {
@@ -275,7 +289,7 @@ const ESTILOS = `
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  font-size: 14px;
+  font-size: 13px;
   font-weight: 600;
   color: var(--psv-azul);
   text-decoration: none;
@@ -291,17 +305,17 @@ const ESTILOS = `
 
 .det-texto p {
   margin: 0 0 24px;
-  font-size: 17.5px;
-  line-height: 1.85;
+  font-size: 16px;
+  line-height: 1.9;
   color: var(--psv-texto);
 }
 
 .det-texto > p:first-child::first-letter {
   float: left;
   margin: 6px 12px 0 0;
-  font-size: 64px;
+  font-size: 58px;
   line-height: 0.85;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--psv-azul);
 }
 
@@ -316,8 +330,8 @@ const ESTILOS = `
   width: 100%;
   padding: 24px;
   box-sizing: border-box;
-  background: var(--psv-fondo);
-  border: 0;
+  background: #ffffff;
+  border: 1px solid var(--psv-borde);
   cursor: zoom-in;
 }
 
@@ -342,12 +356,12 @@ const ESTILOS = `
 .det-foto figcaption {
   margin-top: 12px;
   padding-left: 14px;
-  font-size: 14px;
+  font-size: 13px;
   color: var(--psv-gris);
   border-left: 3px solid var(--psv-celeste-claro);
 }
 
-/* Visor de fotos */
+/* Visor de fotos (pantalla completa) */
 .det-visor {
   position: fixed;
   inset: 0;
@@ -394,7 +408,7 @@ const ESTILOS = `
   bottom: 22px;
   left: 50%;
   transform: translateX(-50%);
-  font-size: 14px;
+  font-size: 13px;
   color: rgba(255, 255, 255, 0.75);
 }
 
@@ -415,7 +429,9 @@ const ESTILOS = `
 
 .det-relacionadas h2 {
   margin: 0;
-  font-size: 28px;
+  font-family: var(--psv-fuente);
+  font-weight: 800;
+  font-size: 24px;
   color: var(--psv-azul);
 }
 
@@ -423,10 +439,14 @@ const ESTILOS = `
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--psv-azul);
   text-decoration: none;
+}
+
+.det-relacionadas-cabecera a:hover {
+  color: var(--psv-celeste);
 }
 
 .det-rel-grid {
@@ -469,15 +489,17 @@ const ESTILOS = `
 .det-rel-texto time {
   display: block;
   margin-bottom: 8px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--psv-celeste);
 }
 
 .det-rel h3 {
   margin: 0;
-  font-size: 19px;
-  line-height: 1.3;
+  font-family: var(--psv-fuente);
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.4;
 }
 
 .det-rel h3 a {
@@ -499,7 +521,9 @@ const ESTILOS = `
 
 .det-vacio h1 {
   margin: 0 0 12px;
-  font-size: 36px;
+  font-family: var(--psv-fuente);
+  font-weight: 800;
+  font-size: 30px;
   color: var(--psv-azul);
 }
 
@@ -517,6 +541,11 @@ const ESTILOS = `
   color: #fff;
   background: var(--psv-azul);
   text-decoration: none;
+  transition: background 0.2s;
+}
+
+.det-vacio a:hover {
+  background: var(--psv-celeste);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -574,7 +603,7 @@ const ESTILOS = `
   }
 
   .det-entrada {
-    font-size: 17px;
+    font-size: 16px;
   }
 
   .det-foto button {

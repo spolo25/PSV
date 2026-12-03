@@ -67,6 +67,7 @@ const t = EN
         { label: "Projects", to: "/proyectos" },
         { label: "Publications", to: "/publicaciones" },
         { label: "Contact us", to: "/contactanos" },
+                { label: "Ethics Line", to: "/linea-etica" },
       ],
     }
   : {
@@ -88,6 +89,7 @@ const t = EN
         { label: "Proyectos", to: "/proyectos" },
         { label: "Publicaciones", to: "/publicaciones" },
         { label: "Contáctanos", to: "/contactanos" },
+                { label: "Línea Ética", to: "/linea-etica" },
       ],
     };
 

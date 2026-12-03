@@ -11,9 +11,7 @@ const CORREO = "obras@psv.com.pe";
 const DIRECCION =
   "Av. del Pinar 180, Chacarilla del Estanque, Santiago de Surco, Lima";
 
-const MAPA_EMBED = `https://www.google.com/maps?q=${encodeURIComponent(
-  DIRECCION
-)}&output=embed`;
+
 const MAPA_LINK = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
   DIRECCION
 )}`;
@@ -383,15 +381,7 @@ function ContactoPage() {
           </div>
         </section>
 
-        {/* ============ MAPA ============ */}
-        <section className="cpg-mapa" aria-label="Ubicación de la oficina">
-          <iframe
-            src={MAPA_EMBED}
-            title="Mapa de la oficina de PSV Constructores"
-            loading="lazy"
-            referrerPolicy="no-referrer-when-downgrade"
-          />
-        </section>
+        
       </main>
     </>
   );

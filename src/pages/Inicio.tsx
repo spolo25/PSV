@@ -165,7 +165,7 @@ const PALETA = {
   celeste: "#4F8CB9",
   azulMedio: "#354080",
   azul: "#253C7F",
-  gris: "#777776",
+  gris: "#575756",        // 👈 antes "#777776"
   grisClaro: "#F4F4F4",
 };
 

@@ -1,6 +1,9 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 /* ================================================================== */
 /* MAPA: zoom al país y departamentos con obras                        */
-/* Paleta oficial PSV: #C0D3E9 #4F8CB9 #354080 #253C7F #777776 #F4F4F4 */
+/* Fondo blanco · Gris #575756 · Montserrat                            */
+/* Paleta PSV: #C0D3E9 #4F8CB9 #354080 #253C7F #575756 #FFFFFF         */
 /* ================================================================== */
 .exp-mapa {
   position: relative;
@@ -78,9 +81,9 @@
 }
 
 .mapa-etiqueta-nombre {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.02em;
   fill: #253C7F;
   paint-order: stroke;
   stroke: #FFFFFF;
@@ -102,9 +105,17 @@
 }
 
 .mapa-burbuja text {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   font-weight: 700;
   fill: #253C7F;
+}
+
+/* Línea que une un círculo corrido con su región */
+.mapa-burbuja-linea {
+  stroke: #4F8CB9;
+  stroke-width: 1.4;
+  stroke-dasharray: 3 3;
+  vector-effect: non-scaling-stroke;
 }
 
 /* ================================================================== */
@@ -118,10 +129,11 @@
   margin: 0;
   padding: 24px 24px 26px;
   list-style: none;
+  border: 1px solid #E3E3E3;
   border-radius: 22px;
   background: #FFFFFF;
   box-shadow: 0 18px 44px rgba(37, 60, 127, 0.12);
-  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   text-align: left;
   overflow: hidden;
   animation: mapa-panel-entrar 0.55s cubic-bezier(0.2, 0.8, 0.2, 1) 0.25s both;
@@ -149,7 +161,7 @@
   to   { opacity: 1; transform: translateX(0); }
 }
 
-/* Botón Volver */
+/* Botón Volver: blanco con borde */
 .mapa-zoom-panel .mapa-volver {
   align-self: flex-start;
   display: inline-flex;
@@ -159,16 +171,16 @@
   height: auto;
   margin: 4px 0 20px;
   padding: 8px 16px 8px 12px;
-  border: 0;
+  border: 1px solid #E3E3E3;
   border-radius: 999px;
-  background: #F4F4F4;
+  background: #FFFFFF;
   font: inherit;
   font-weight: 600;
-  font-size: 0.86rem;
+  font-size: 0.8rem;
   line-height: 1.2;
   color: #253C7F;
   cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .mapa-zoom-panel .mapa-volver svg {
@@ -184,6 +196,7 @@
 }
 
 .mapa-zoom-panel .mapa-volver:hover {
+  border-color: #253C7F;
   background: #253C7F;
   color: #FFFFFF;
 }
@@ -194,7 +207,7 @@
 
 .mapa-zoom-kicker {
   font-weight: 600;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: #4F8CB9;
@@ -203,14 +216,14 @@
 .mapa-zoom-pais {
   display: block;
   margin: 2px 0 16px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 2.8rem;
-  line-height: 0.95;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 2.1rem;
+  line-height: 1.05;
   color: #253C7F;
 }
 
-/* Total de obras */
+/* Total de obras (tarjeta azul destacada) */
 .mapa-zoom-obras {
   display: flex;
   align-items: center;
@@ -219,17 +232,17 @@
   border-radius: 14px;
   background: linear-gradient(135deg, #354080, #253C7F);
   font-weight: 600;
-  font-size: 0.82rem;
-  line-height: 1.2;
+  font-size: 0.75rem;
+  line-height: 1.25;
   letter-spacing: 0.04em;
   text-transform: uppercase;
   color: #C0D3E9;
 }
 
 .mapa-zoom-numero {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 2.6rem;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 2.1rem;
   line-height: 1;
   color: #FFFFFF;
   font-variant-numeric: tabular-nums;
@@ -245,19 +258,19 @@
   padding: 14px 16px;
   border-radius: 14px;
   border: 1px dashed #C0D3E9;
-  background: #F4F4F4;
+  background: #FFFFFF;
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .mapa-zoom-info.is-activa {
   border-style: solid;
   border-color: #4F8CB9;
-  background: rgba(192, 211, 233, 0.35);
+  background: rgba(192, 211, 233, 0.25);
 }
 
 .mapa-zoom-tipo {
   font-weight: 600;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: #4F8CB9;
@@ -266,24 +279,24 @@
 .mapa-zoom-zona {
   display: block;
   margin: 2px 0;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 1.8rem;
-  line-height: 1.05;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.4rem;
+  line-height: 1.15;
   color: #253C7F;
 }
 
 .mapa-zoom-zona-obras {
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   color: #354080;
 }
 
 .mapa-zoom-ayuda {
   margin: 0;
-  font-size: 0.92rem;
-  line-height: 1.45;
-  color: #777776;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #575756;
 }
 
 .mapa-zoom-ayuda.is-error {
@@ -299,9 +312,9 @@
   flex-wrap: wrap;
   gap: 8px 14px;
   margin-bottom: 18px;
-  font-size: 0.78rem;
+  font-size: 0.74rem;
   font-weight: 500;
-  color: #777776;
+  color: #575756;
 }
 
 .mapa-zoom-leyenda span {
@@ -329,10 +342,10 @@
 .mapa-zoom-lista-titulo {
   margin-bottom: 8px;
   font-weight: 600;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #777776;
+  color: #575756;
 }
 
 .mapa-zoom-lista {
@@ -360,9 +373,10 @@
   transition: background 0.15s ease;
 }
 
+/* Al pasar el mouse: celeste muy suave de la paleta */
 .mapa-zoom-lista button:hover,
 .mapa-zoom-lista button.is-activa {
-  background: #F4F4F4;
+  background: rgba(192, 211, 233, 0.25);
 }
 
 .mapa-zoom-lista-fila {
@@ -374,23 +388,25 @@
 
 .mapa-zoom-lista-nombre {
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
+  color: #575756;
 }
 
 .mapa-zoom-lista-num {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   font-weight: 700;
-  font-size: 1.15rem;
+  font-size: 0.95rem;
   line-height: 1;
   color: #253C7F;
   font-variant-numeric: tabular-nums;
 }
 
+/* Riel de la barra: celeste claro de la paleta */
 .mapa-zoom-barra {
   display: block;
   height: 6px;
   border-radius: 999px;
-  background: #F4F4F4;
+  background: rgba(192, 211, 233, 0.4);
   overflow: hidden;
 }
 
@@ -418,7 +434,7 @@
   border-radius: 999px;
   background: #253C7F;
   font-weight: 600;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   color: #FFFFFF;
   text-decoration: none;
   box-shadow: 0 10px 22px rgba(37, 60, 127, 0.28);
@@ -437,7 +453,7 @@
 }
 
 .mapa-zoom-link:hover {
-  background: #354080;
+  background: #4F8CB9;
   color: #FFFFFF;
 }
 
@@ -451,21 +467,10 @@
   outline-offset: 2px;
 }
 
-/* ---------- Sin animaciones para quien lo prefiera ---------- */
-@media (prefers-reduced-motion: reduce) {
-  .mapa-zoom,
-  .mapa-regiones,
-  .mapa-regiones.is-visible,
-  .mapa-marcadores {
-    transition: none;
-  }
-
-  .mapa-zoom-panel,
-  .mapa-zoom-barra span {
-    animation: none;
-  }
-}
-/* Al hacer zoom: sin texto a la derecha, el mapa usa ese espacio */
+/* ================================================================== */
+/* DISTRIBUCIÓN AL HACER ZOOM                                          */
+/* ================================================================== */
+/* Sin texto a la derecha: el mapa usa ese espacio */
 .exp-grid.is-zoom {
   grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
 }
@@ -476,37 +481,7 @@
   justify-self: center;
 }
 
-/* Los textos de la derecha reaparecen suave al volver al mapa */
-.exp-col-der {
-  animation: mapa-panel-entrar 0.45s ease both;
-}
-
-@media (max-width: 900px) {
-  .exp-grid.is-zoom {
-    grid-template-columns: 1fr;
-  }
-}
-.exp-boton {
-  animation: mapa-panel-entrar 0.45s ease both;
-}
-/* Línea que une un círculo corrido con su región */
-.mapa-burbuja-linea {
-  stroke: #4F8CB9;
-  stroke-width: 1.4;
-  stroke-dasharray: 3 3;
-  vector-effect: non-scaling-stroke;
-}
-/* Al hacer zoom: sin texto a la derecha, el mapa usa ese espacio */
-.exp-grid.is-zoom {
-  grid-template-columns: minmax(280px, 340px) minmax(0, 1fr);
-}
-
-.exp-grid.is-zoom .exp-centro {
-  width: 100%;
-  max-width: 820px;
-  justify-self: center;
-}
-
+/* Los textos de la derecha y el botón reaparecen suave al volver */
 .exp-col-der,
 .exp-boton {
   animation: mapa-panel-entrar 0.45s ease both;
@@ -518,13 +493,9 @@
   }
 }
 
-/* Línea que une un círculo corrido con su región */
-.mapa-burbuja-linea {
-  stroke: #4F8CB9;
-  stroke-width: 1.4;
-  stroke-dasharray: 3 3;
-  vector-effect: non-scaling-stroke;
-}
+/* ================================================================== */
+/* FOTOS DE LA TARJETA                                                 */
+/* ================================================================== */
 .mapa-foto {
   overflow: hidden;
 }
@@ -542,6 +513,18 @@
   to   { opacity: 1; transform: scale(1); }
 }
 
+/* ---------- Sin animaciones para quien lo prefiera ---------- */
 @media (prefers-reduced-motion: reduce) {
-  .mapa-foto-img { animation: none; }
+  .mapa-zoom,
+  .mapa-regiones,
+  .mapa-regiones.is-visible,
+  .mapa-marcadores {
+    transition: none;
+  }
+
+  .mapa-zoom-panel,
+  .mapa-zoom-barra span,
+  .mapa-foto-img {
+    animation: none;
+  }
 }

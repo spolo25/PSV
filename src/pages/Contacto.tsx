@@ -216,11 +216,11 @@ function Contacto() {
 }
 
 /* ================================================================== */
-/* ESTILOS — Paleta oficial PSV                                        */
-/* #253c7f · #354080 · #4f8cb9 · #c0d3e9 · #777776 · #f4f4f4           */
+/* ESTILOS — Paleta oficial PSV · Fondo blanco · Gris #575756 · Montserrat */
+/* #253c7f · #354080 · #4f8cb9 · #c0d3e9 · #575756 · #ffffff           */
 /* ================================================================== */
 const estilos = `
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
 
 .contacto {
   --ct-primary: #253c7f;
@@ -228,13 +228,13 @@ const estilos = `
   --ct-accent: #4f8cb9;
   --ct-light: #c0d3e9;
   --ct-deep: #1b2c5e;
-  --ct-gray: #777776;
-  --ct-bg: #f4f4f4;
-  --ct-text: #4a4a49;
+  --ct-gray: #575756;
+  --ct-bg: #ffffff;
+  --ct-text: #575756;
   --ct-line: #dcdcdc;
   --ct-gradient: linear-gradient(90deg, #c0d3e9 0%, #4f8cb9 29%, #354080 68%, #253c7f 96%);
-  --ct-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  --ct-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  --ct-display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --ct-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 
   position: relative;
   display: grid;
@@ -298,6 +298,7 @@ const estilos = `
 .contacto-imagen-kicker {
   margin: 0 0 6px;
   font-weight: 600;
+  font-size: 0.9rem;
   color: var(--ct-light);
 }
 
@@ -305,8 +306,8 @@ const estilos = `
   margin: 0;
   font-family: var(--ct-display);
   font-weight: 700;
-  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
-  line-height: 1.15;
+  font-size: clamp(1.1rem, 1.8vw, 1.45rem);
+  line-height: 1.3;
 }
 
 /* ---------- Formulario ---------- */
@@ -323,6 +324,7 @@ const estilos = `
   gap: 12px;
   margin: 0 0 14px;
   font-weight: 600;
+  font-size: 0.95rem;
   color: var(--ct-accent);
 }
 
@@ -336,17 +338,17 @@ const estilos = `
 .contacto-header h2 {
   margin: 0 0 14px;
   font-family: var(--ct-display);
-  font-weight: 700;
-  font-size: clamp(2.6rem, 4.5vw, 3.6rem);
-  line-height: 0.95;
+  font-weight: 800;
+  font-size: clamp(2.1rem, 3.6vw, 2.9rem);
+  line-height: 1.05;
   color: var(--ct-primary);
 }
 
 .contacto-intro {
   max-width: 48ch;
   margin: 0 0 36px;
-  font-size: 1.05rem;
-  line-height: 1.6;
+  font-size: 1rem;
+  line-height: 1.7;
   color: var(--ct-text);
 }
 
@@ -371,9 +373,9 @@ const estilos = `
 }
 
 .contacto-campo label {
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 600;
-  color: var(--ct-deep);
+  color: var(--ct-gray);
 }
 
 .contacto-opcional {
@@ -389,7 +391,7 @@ const estilos = `
   border-radius: 2px;
   background: #ffffff;
   font: inherit;
-  font-size: 1rem;
+  font-size: 0.95rem;
   color: var(--ct-deep);
   transition: border-color 160ms ease, box-shadow 160ms ease;
 }
@@ -428,7 +430,7 @@ const estilos = `
   color: #ffffff;
   font: inherit;
   font-weight: 600;
-  font-size: 1.05rem;
+  font-size: 0.98rem;
   cursor: pointer;
   transition: background-color 180ms ease;
 }
@@ -449,7 +451,7 @@ const estilos = `
 
 .contacto-estado {
   margin: 0;
-  font-size: 0.95rem;
+  font-size: 0.9rem;
 }
 
 .contacto-estado.is-ok {

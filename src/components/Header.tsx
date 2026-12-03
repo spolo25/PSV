@@ -9,7 +9,6 @@ const links = [
   { es: "SOLUCIONES", en: "SOLUTIONS", to: "/soluciones" },
   { es: "PROYECTOS", en: "PROJECTS", to: "/proyectos" },
   { es: "PUBLICACIONES", en: "PUBLICATIONS", to: "/publicaciones" },
-  { es: "LÍNEA ÉTICA", en: "ETHICS LINE", to: "/linea-etica" },
 ];
 
 function Header() {

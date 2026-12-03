@@ -132,19 +132,27 @@ function Tarjeta({ p }: { p: Publicacion }) {
 }
 
 /* ------------------------------------------------------------------ */
-/* ESTILOS                                                             */
+/* ESTILOS — Fondo blanco · Gris #575756 · Montserrat                  */
 /* ------------------------------------------------------------------ */
 const ESTILOS = `
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 .pub-page {
   --psv-azul: #253c7f;
   --psv-azul-medio: #354080;
   --psv-celeste: #4f8cb9;
   --psv-celeste-claro: #c0d3e9;
-  --psv-gris: #777776;
-  --psv-fondo: #eef2f8;
-  --psv-texto: #4a4a4a;
-  --psv-borde: #e3e8f1;
+  --psv-gris: #575756;
+  --psv-fondo: #ffffff;
+  --psv-tinte: rgba(192, 211, 233, 0.4); /* celeste suave para círculos y contadores */
+  --psv-texto: #575756;
+  --psv-borde: #e3e3e3;
+  --psv-fuente: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
   padding-bottom: 110px;
+  background: #ffffff;
+  color: var(--psv-texto);
+  font-family: var(--psv-fuente);
 }
 
 .pub-container {
@@ -163,11 +171,12 @@ const ESTILOS = `
   stroke-linejoin: round;
 }
 
-/* ---------- Encabezado ---------- */
+/* ---------- Encabezado (blanco con cuadrícula suave) ---------- */
 .pub-hero {
   position: relative;
   padding: 36px 0 84px;
-  background-color: var(--psv-fondo);
+  border-bottom: 1px solid var(--psv-borde);
+  background-color: #ffffff;
   background-image:
     linear-gradient(rgba(37, 60, 127, 0.05) 1px, transparent 1px),
     linear-gradient(90deg, rgba(37, 60, 127, 0.05) 1px, transparent 1px);
@@ -183,16 +192,18 @@ const ESTILOS = `
 
 .pub-hero h1 {
   margin: 0 0 14px;
-  font-size: clamp(42px, 5.6vw, 72px);
-  line-height: 1.02;
-  font-weight: 500;
+  font-family: var(--psv-fuente);
+  font-size: clamp(34px, 4.6vw, 58px);
+  line-height: 1.08;
+  font-weight: 800;
   color: var(--psv-azul);
 }
 
 .pub-hero-intro {
   margin: 0 0 32px;
-  font-size: 18px;
-  color: var(--psv-azul);
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--psv-texto);
 }
 
 .pub-buscador {
@@ -216,7 +227,7 @@ const ESTILOS = `
   box-sizing: border-box;
   padding: 14px 48px 14px 48px;
   font: inherit;
-  font-size: 15px;
+  font-size: 14px;
   color: var(--psv-azul);
   background: #fff;
   border: 1px solid var(--psv-borde);
@@ -226,7 +237,8 @@ const ESTILOS = `
 }
 
 .pub-buscador input::placeholder {
-  color: #8d96a8;
+  color: var(--psv-gris);
+  opacity: 0.8;
 }
 
 .pub-buscador input:focus {
@@ -247,7 +259,7 @@ const ESTILOS = `
   padding: 0;
   border: 0;
   border-radius: 50%;
-  background: var(--psv-fondo);
+  background: var(--psv-tinte);
   color: var(--psv-gris);
   cursor: pointer;
   font-size: 18px;
@@ -263,22 +275,23 @@ const ESTILOS = `
   min-width: 150px;
   padding: 24px 28px;
   background: #fff;
+  border: 1px solid var(--psv-borde);
   border-radius: 18px;
   box-shadow: 0 18px 40px rgba(37, 60, 127, 0.1);
 }
 
 .pub-contador strong {
   display: block;
-  font-size: 48px;
+  font-size: 42px;
   line-height: 1;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--psv-azul);
 }
 
 .pub-contador span {
   display: block;
   margin-top: 10px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -313,7 +326,7 @@ const ESTILOS = `
   gap: 10px;
   padding: 13px 18px;
   font: inherit;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   white-space: nowrap;
   color: var(--psv-azul);
@@ -331,7 +344,8 @@ const ESTILOS = `
 }
 
 .pub-filtro.is-vacio:not(.is-activo) {
-  color: #8d96a8;
+  color: var(--psv-gris);
+  opacity: 0.7;
 }
 
 .pub-filtro.is-activo {
@@ -350,10 +364,10 @@ const ESTILOS = `
   min-width: 22px;
   padding: 2px 7px;
   box-sizing: border-box;
-  font-size: 12px;
+  font-size: 11px;
   text-align: center;
   border-radius: 999px;
-  background: var(--psv-fondo);
+  background: var(--psv-tinte);
   color: var(--psv-azul);
 }
 
@@ -372,7 +386,7 @@ const ESTILOS = `
   align-items: center;
   gap: 12px;
   margin: 0 0 14px;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
@@ -389,15 +403,15 @@ const ESTILOS = `
 .pub-fecha {
   display: block;
   margin-bottom: 10px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
   color: var(--psv-celeste);
 }
 
 .pub-resumen {
   margin: 0;
-  font-size: 15.5px;
-  line-height: 1.7;
+  font-size: 14.5px;
+  line-height: 1.75;
   color: var(--psv-texto);
 }
 
@@ -409,7 +423,7 @@ const ESTILOS = `
   align-items: center;
   gap: 7px;
   padding: 7px 13px;
-  font-size: 12.5px;
+  font-size: 11.5px;
   font-weight: 600;
   color: var(--psv-azul);
   background: #fff;
@@ -428,7 +442,7 @@ const ESTILOS = `
   align-items: center;
   gap: 12px;
   margin-top: 26px;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   color: var(--psv-azul);
 }
@@ -439,7 +453,7 @@ const ESTILOS = `
   width: 34px;
   height: 34px;
   border-radius: 50%;
-  background: var(--psv-fondo);
+  background: var(--psv-tinte);
   color: var(--psv-azul);
   transition: background-color 0.2s, color 0.2s, transform 0.2s;
 }
@@ -486,6 +500,7 @@ const ESTILOS = `
   margin-inline: auto;
   overflow: hidden;
   background: #fff;
+  border: 1px solid var(--psv-borde);
   border-radius: 20px;
   box-shadow: 0 24px 60px rgba(37, 60, 127, 0.1);
   transition: box-shadow 0.25s, transform 0.25s;
@@ -531,9 +546,10 @@ const ESTILOS = `
 
 .pub-destacada h2 {
   margin: 0 0 16px;
-  font-size: clamp(26px, 2.6vw, 32px);
-  line-height: 1.2;
-  font-weight: 700;
+  font-family: var(--psv-fuente);
+  font-size: clamp(22px, 2.2vw, 27px);
+  line-height: 1.25;
+  font-weight: 800;
 }
 
 .pub-destacada:hover .pub-leer-flecha,
@@ -546,7 +562,7 @@ const ESTILOS = `
 .pub-mostrando {
   margin: 36px 0 0;
   text-align: center;
-  font-size: 14px;
+  font-size: 13px;
   color: var(--psv-gris);
 }
 
@@ -564,6 +580,7 @@ const ESTILOS = `
   flex-direction: column;
   overflow: hidden;
   background: #fff;
+  border: 1px solid var(--psv-borde);
   border-radius: 18px;
   box-shadow: 0 16px 40px rgba(37, 60, 127, 0.08);
   transition: box-shadow 0.25s, transform 0.25s;
@@ -587,8 +604,9 @@ const ESTILOS = `
 
 .pub-tarjeta h3 {
   margin: 0 0 12px;
-  font-size: 20px;
-  line-height: 1.3;
+  font-family: var(--psv-fuente);
+  font-size: 17px;
+  line-height: 1.35;
   font-weight: 700;
 }
 
@@ -622,7 +640,7 @@ const ESTILOS = `
   height: 60px;
   margin: 0 auto 18px;
   border-radius: 50%;
-  background: var(--psv-fondo);
+  background: var(--psv-tinte);
   color: var(--psv-celeste);
 }
 
@@ -633,7 +651,9 @@ const ESTILOS = `
 
 .pub-vacio h2 {
   margin: 0 0 8px;
-  font-size: 22px;
+  font-family: var(--psv-fuente);
+  font-weight: 800;
+  font-size: 20px;
   color: var(--psv-azul);
 }
 
@@ -645,17 +665,18 @@ const ESTILOS = `
 .pub-vacio button {
   padding: 13px 24px;
   font: inherit;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 600;
   color: #fff;
   background: var(--psv-azul);
   border: 0;
   border-radius: 999px;
   cursor: pointer;
+  transition: background 0.2s;
 }
 
 .pub-vacio button:hover {
-  background: var(--psv-azul-medio);
+  background: var(--psv-celeste);
 }
 
 @media (prefers-reduced-motion: reduce) {

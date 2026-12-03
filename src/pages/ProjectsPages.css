@@ -1,21 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap");
+
 /* ================================================================== */
-/* PROYECTOS — Paleta oficial PSV                                      */
+/* PROYECTOS — Fondo blanco · Gris #575756 · Montserrat                */
 /* ================================================================== */
 .portfolio-page {
   --azul: #253c7f;
+  --azul-medio: #354080;
   --azul-oscuro: #1b2c5e;
   --celeste: #4f8cb9;
-  --celeste-claro: #eaf1f8;
-  --texto: #4a4f57;
-  --texto-suave: #6b7079;
-  --linea: #e6e8eb;
-  --fondo-hero: #f3f6fa;
+  --celeste-claro: rgba(192, 211, 233, 0.4); /* #C0D3E9 suave */
+  --texto: #575756;
+  --texto-suave: #575756;
+  --linea: #e3e3e3;
+  --fondo-hero: #ffffff;
   --sombra: 0 10px 30px rgba(27, 44, 94, 0.08);
   --sombra-fuerte: 0 20px 44px rgba(27, 44, 94, 0.16);
   --sombra-boton: 0 6px 18px rgba(27, 44, 94, 0.1);
+  --fuente: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 
   background: #ffffff;
-  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--fuente);
   color: var(--texto);
 }
 
@@ -37,15 +41,16 @@
 }
 
 /* ================================================================== */
-/* ENCABEZADO con cuadrícula tipo plano                                */
+/* ENCABEZADO: blanco con cuadrícula tipo plano                        */
 /* ================================================================== */
 .portfolio-hero {
   position: relative;
   padding: clamp(28px, 4vw, 44px) 0 clamp(96px, 10vw, 124px);
-  background-color: var(--fondo-hero);
+  border-bottom: 1px solid var(--linea);
+  background-color: #ffffff;
   background-image:
-    linear-gradient(rgba(79, 140, 185, 0.09) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(79, 140, 185, 0.09) 1px, transparent 1px);
+    linear-gradient(rgba(37, 60, 127, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 60, 127, 0.05) 1px, transparent 1px);
   background-size: 44px 44px;
   background-position: -1px -1px;
   overflow: hidden;
@@ -56,7 +61,7 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(90deg, var(--fondo-hero) 15%, rgba(243, 246, 250, 0.4) 60%, rgba(243, 246, 250, 0) 100%);
+  background: linear-gradient(90deg, #ffffff 15%, rgba(255, 255, 255, 0.4) 60%, rgba(255, 255, 255, 0) 100%);
   pointer-events: none;
 }
 
@@ -77,22 +82,22 @@
   display: flex;
   align-items: center;
   gap: 12px;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   font-weight: 600;
 }
 
 .portfolio-breadcrumb a {
-  color: var(--celeste);
+  color: var(--texto);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .portfolio-breadcrumb a:hover {
-  color: var(--azul);
+  color: var(--celeste);
 }
 
 .portfolio-breadcrumb-sep {
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   line-height: 1;
   font-weight: 700;
   color: var(--celeste);
@@ -108,13 +113,13 @@
   align-items: center;
   gap: 12px;
   padding: 10px 20px;
-  border: 0;
+  border: 1px solid var(--linea);
   border-radius: 999px;
   background: #ffffff;
   box-shadow: var(--sombra-boton);
   font: inherit;
   font-weight: 600;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   color: var(--azul);
   cursor: pointer;
   transition: box-shadow 0.2s ease;
@@ -147,19 +152,20 @@
 
 .portfolio-hero h1 {
   margin: 0 0 20px;
-  font-weight: 300;
-  font-size: clamp(2.8rem, 6.5vw, 5.2rem);
-  line-height: 1.02;
-  letter-spacing: -0.015em;
+  font-family: var(--fuente);
+  font-weight: 800;
+  font-size: clamp(2.3rem, 5.2vw, 4.2rem);
+  line-height: 1.05;
+  letter-spacing: -0.01em;
   color: var(--azul);
 }
 
 .portfolio-intro {
   max-width: 600px;
   margin: 0;
-  font-size: clamp(1.08rem, 1.7vw, 1.3rem);
-  line-height: 1.55;
-  color: var(--azul-oscuro);
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.7;
+  color: var(--texto);
 }
 
 .portfolio-totales {
@@ -173,17 +179,17 @@
   flex-direction: column-reverse;
   min-width: 150px;
   padding: 20px 24px;
+  border: 1px solid var(--linea);
   border-radius: 16px;
-  background: rgba(255, 255, 255, 0.85);
+  background: #ffffff;
   box-shadow: var(--sombra-boton);
-  backdrop-filter: blur(4px);
 }
 
 .portfolio-totales dd {
   margin: 0 0 4px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 3rem;
+  font-family: var(--fuente);
+  font-weight: 800;
+  font-size: 2.5rem;
   line-height: 1;
   color: var(--azul);
   font-variant-numeric: tabular-nums;
@@ -191,7 +197,7 @@
 
 .portfolio-totales dt {
   font-weight: 600;
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   color: var(--texto-suave);
@@ -215,17 +221,17 @@
   align-items: center;
   gap: 10px;
   padding: 13px 16px 13px 20px;
-  border: 0;
+  border: 1px solid var(--linea);
   border-radius: 999px;
   background: #ffffff;
   box-shadow: var(--sombra-boton);
   font: inherit;
   font-weight: 600;
-  font-size: 0.98rem;
+  font-size: 0.88rem;
   color: var(--azul);
   white-space: nowrap;
   cursor: pointer;
-  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+  transition: background 0.25s ease, color 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease, border-color 0.25s ease;
 }
 
 .portfolio-tabs button .portfolio-icono {
@@ -241,7 +247,7 @@
   padding: 0 7px;
   border-radius: 999px;
   background: var(--celeste-claro);
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   font-weight: 700;
   color: var(--azul);
   font-variant-numeric: tabular-nums;
@@ -252,8 +258,10 @@
   box-shadow: 0 8px 22px rgba(27, 44, 94, 0.18);
 }
 
+/* Activo: degradado con los azules oficiales */
 .portfolio-tabs button.is-activo {
-  background: linear-gradient(135deg, #3a63c4 0%, var(--azul) 55%, var(--azul-oscuro) 100%);
+  border-color: transparent;
+  background: linear-gradient(135deg, #4f8cb9 0%, #354080 55%, #253c7f 100%);
   color: #ffffff;
   box-shadow: 0 10px 24px rgba(37, 60, 127, 0.35);
 }
@@ -271,7 +279,7 @@
 .portfolio-tabs button.is-vacio:not(.is-activo) {
   opacity: 0.55;
   box-shadow: none;
-  background: #f7f9fb;
+  background: #ffffff;
 }
 
 /* ================================================================== */
@@ -279,6 +287,7 @@
 /* ================================================================== */
 .portfolio-list {
   padding: clamp(56px, 7vw, 90px) 0 clamp(64px, 8vw, 100px);
+  background: #ffffff;
 }
 
 .portfolio-grid {
@@ -292,6 +301,7 @@
   display: flex;
   flex-direction: column;
   overflow: hidden;
+  border: 1px solid var(--linea);
   border-radius: 20px;
   background: #ffffff;
   box-shadow: var(--sombra);
@@ -314,7 +324,7 @@
   display: block;
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: var(--fondo-hero);
+  background: var(--celeste-claro); /* se ve solo mientras carga la foto */
 }
 
 .portfolio-card-image img {
@@ -342,7 +352,7 @@
   background: rgba(255, 255, 255, 0.94);
   box-shadow: 0 4px 14px rgba(0, 0, 0, 0.12);
   font-weight: 600;
-  font-size: 0.82rem;
+  font-size: 0.75rem;
   color: var(--azul);
   backdrop-filter: blur(6px);
 }
@@ -367,7 +377,7 @@
   gap: 12px;
   margin-bottom: 14px;
   font-weight: 600;
-  font-size: 0.8rem;
+  font-size: 0.72rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--celeste);
@@ -382,9 +392,10 @@
 
 .portfolio-card-content h3 {
   margin: 0 0 12px;
-  font-weight: 600;
-  font-size: 1.4rem;
-  line-height: 1.25;
+  font-family: var(--fuente);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.3;
 }
 
 .portfolio-card-content h3 a {
@@ -402,7 +413,7 @@
   align-items: center;
   gap: 8px;
   margin: 0 0 14px;
-  font-size: 0.92rem;
+  font-size: 0.85rem;
   font-weight: 500;
   color: var(--texto-suave);
 }
@@ -418,8 +429,8 @@
 
 .portfolio-summary {
   margin: 0 0 24px;
-  font-size: 1rem;
-  line-height: 1.6;
+  font-size: 0.93rem;
+  line-height: 1.7;
   color: var(--texto);
 }
 
@@ -429,7 +440,7 @@
   gap: 12px;
   margin-top: auto;
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   color: var(--azul);
   text-decoration: none;
   transition: color 0.2s ease;
@@ -485,21 +496,22 @@
   }
 
   .portfolio-card.is-destacado h3 {
-    font-size: 1.9rem;
+    font-size: 1.55rem;
   }
 }
 
 /* ---------- Sin resultados y contador ---------- */
 .portfolio-vacio {
   padding: 56px 24px;
+  border: 1px dashed #c0d3e9;
   border-radius: 20px;
-  background: var(--fondo-hero);
+  background: #ffffff;
   text-align: center;
 }
 
 .portfolio-vacio p {
   margin: 0 0 18px;
-  font-size: 1.05rem;
+  font-size: 1rem;
   color: var(--texto);
 }
 
@@ -512,12 +524,17 @@
   font-weight: 600;
   color: #ffffff;
   cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.portfolio-vacio button:hover {
+  background: var(--celeste);
 }
 
 .portfolio-count {
   margin: 48px 0 0;
   text-align: center;
-  font-size: 0.95rem;
+  font-size: 0.88rem;
   color: var(--texto-suave);
 }
 
@@ -554,7 +571,7 @@
   }
 
   .portfolio-totales dd {
-    font-size: 2.4rem;
+    font-size: 2rem;
   }
 
   /* Los filtros se deslizan de lado */
@@ -573,7 +590,7 @@
 
   .portfolio-tabs button {
     padding: 11px 12px 11px 16px;
-    font-size: 0.92rem;
+    font-size: 0.84rem;
   }
 
   .portfolio-grid {
@@ -601,6 +618,7 @@
     transform: none;
   }
 }
+
 /* ================================================================== */
 /* SEGUNDA FILA: TIPO DE ENSAYO                                        */
 /* ================================================================== */
@@ -613,9 +631,9 @@
   margin: 22px auto 0;
   padding: 14px 18px;
   max-width: 900px;
-  border: 1px solid #C0D3E9;
+  border: 1px solid #c0d3e9;
   border-radius: 999px;
-  background: #FFFFFF;
+  background: #ffffff;
   animation: subtabs-entrar 0.35s ease both;
 }
 
@@ -627,10 +645,10 @@
 .portfolio-subtabs-label {
   margin-right: 4px;
   font-weight: 600;
-  font-size: 0.78rem;
+  font-size: 0.72rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: #777776;
+  color: #575756;
 }
 
 .portfolio-subtabs button {
@@ -638,33 +656,33 @@
   align-items: center;
   gap: 10px;
   padding: 8px 10px 8px 16px;
-  border: 1px solid #C0D3E9;
+  border: 1px solid #c0d3e9;
   border-radius: 999px;
-  background: #FFFFFF;
+  background: #ffffff;
   font: inherit;
   font-weight: 600;
-  font-size: 0.92rem;
-  color: #253C7F;
+  font-size: 0.84rem;
+  color: #253c7f;
   cursor: pointer;
   transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .portfolio-subtabs button:hover {
-  border-color: #4F8CB9;
+  border-color: #4f8cb9;
 }
 
 .portfolio-subtab-texto {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
 .portfolio-subtab-texto small {
   font-weight: 500;
-  font-size: 0.7rem;
+  font-size: 0.66rem;
   letter-spacing: 0.04em;
-  color: #777776;
+  color: #575756;
 }
 
 .portfolio-subtab-num {
@@ -674,26 +692,26 @@
   height: 24px;
   padding: 0 6px;
   border-radius: 999px;
-  background: #F4F4F4;
-  font-size: 0.78rem;
+  background: rgba(192, 211, 233, 0.4);
+  font-size: 0.72rem;
   font-weight: 700;
-  color: #253C7F;
+  color: #253c7f;
 }
 
 /* Activo */
 .portfolio-subtabs button.is-activo {
-  border-color: #4F8CB9;
-  background: #4F8CB9;
-  color: #FFFFFF;
+  border-color: #4f8cb9;
+  background: #4f8cb9;
+  color: #ffffff;
 }
 
 .portfolio-subtabs button.is-activo small {
-  color: #C0D3E9;
+  color: #ffffff;
 }
 
 .portfolio-subtabs button.is-activo .portfolio-subtab-num {
   background: rgba(255, 255, 255, 0.25);
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 /* Sin proyectos todavía */

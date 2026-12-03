@@ -1,5 +1,7 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 /* ================================================================== */
-/* MAPA DEL PAÍS EN GRANDE                                             */
+/* MAPA DEL PAÍS EN GRANDE — Fondo blanco · Gris #575756 · Montserrat  */
 /* ================================================================== */
 .mp-fondo {
   position: fixed;
@@ -8,9 +10,9 @@
   display: grid;
   place-items: center;
   padding: clamp(12px, 3vw, 40px);
-  background: rgba(17, 30, 66, 0.72);
+  background: rgba(17, 30, 66, 0.72); /* capa detrás de la ventana */
   backdrop-filter: blur(6px);
-  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   animation: mp-fondo-entrar 0.35s ease both;
 }
 
@@ -27,7 +29,7 @@
   max-height: calc(100vh - 48px);
   overflow: hidden;
   border-radius: 24px;
-  background: #f3f6fa;
+  background: #ffffff;
   box-shadow: 0 30px 80px rgba(0, 0, 0, 0.35);
   animation: mp-dialogo-entrar 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
@@ -47,12 +49,12 @@
   place-items: center;
   width: 44px;
   height: 44px;
-  border: 0;
+  border: 1px solid #e3e3e3;
   border-radius: 50%;
   background: #ffffff;
   box-shadow: 0 6px 18px rgba(27, 44, 94, 0.15);
   cursor: pointer;
-  transition: background 0.2s ease;
+  transition: background 0.2s ease, border-color 0.2s ease;
 }
 
 .mp-cerrar svg {
@@ -65,6 +67,7 @@
 }
 
 .mp-cerrar:hover {
+  border-color: #253c7f;
   background: #253c7f;
 }
 
@@ -81,10 +84,11 @@
   min-height: 420px;
   padding: 24px;
   overflow: auto;
-  background-color: #eef3f8;
+  border-right: 1px solid #e3e3e3;
+  background-color: #ffffff;
   background-image:
-    linear-gradient(rgba(79, 140, 185, 0.08) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(79, 140, 185, 0.08) 1px, transparent 1px);
+    linear-gradient(rgba(37, 60, 127, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 60, 127, 0.05) 1px, transparent 1px);
   background-size: 36px 36px;
 }
 
@@ -117,13 +121,12 @@
 
 /* Nombres sobre el mapa */
 .mp-etiquetas text {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   font-weight: 600;
-  font-size: 12px;
-  letter-spacing: 0.02em;
+  font-size: 10.5px;
   fill: #ffffff;
   paint-order: stroke;
-  stroke: rgba(27, 44, 94, 0.55);
+  stroke: rgba(27, 44, 94, 0.6);
   stroke-width: 2.5px;
   stroke-linejoin: round;
   pointer-events: none;
@@ -131,14 +134,14 @@
 }
 
 .mp-etiquetas text.is-activa {
-  font-size: 14px;
+  font-size: 12.5px;
   stroke: #1b2c5e;
 }
 
 .mp-estado {
   margin: 0;
   font-weight: 600;
-  color: #253c7f;
+  color: #575756;
 }
 
 /* ---------- Panel ---------- */
@@ -152,7 +155,7 @@
 
 .mp-kicker {
   font-weight: 600;
-  font-size: 0.8rem;
+  font-size: 0.75rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
   color: #4f8cb9;
@@ -160,10 +163,10 @@
 
 .mp-titulo {
   margin: 4px 0 18px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 3rem;
-  line-height: 1;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 2.3rem;
+  line-height: 1.05;
   color: #253c7f;
 }
 
@@ -172,17 +175,18 @@
   align-items: baseline;
   gap: 10px;
   padding: 12px 16px;
+  border: 1px solid #e3e3e3;
   border-left: 3px solid #253c7f;
-  background: #f3f6fa;
+  background: #ffffff;
   font-weight: 600;
-  font-size: 0.9rem;
-  color: #6b7079;
+  font-size: 0.85rem;
+  color: #575756;
 }
 
 .mp-obras-num {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 2.2rem;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.9rem;
   line-height: 1;
   color: #253c7f;
 }
@@ -195,36 +199,36 @@
   min-height: 132px;
   margin: 22px 0 8px;
   padding: 18px 0;
-  border-top: 1px solid #e6e8eb;
-  border-bottom: 1px solid #e6e8eb;
+  border-top: 1px solid #e3e3e3;
+  border-bottom: 1px solid #e3e3e3;
 }
 
 .mp-info-tipo {
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   color: #4f8cb9;
 }
 
 .mp-info-nombre {
   margin: 2px 0 6px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 2rem;
-  line-height: 1.05;
-  color: #1b2c5e;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: 1.6rem;
+  line-height: 1.1;
+  color: #253c7f;
 }
 
 .mp-info-ayuda {
   margin: 0;
-  font-size: 0.98rem;
-  line-height: 1.5;
-  color: #6b7079;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: #575756;
 }
 
 .mp-total {
   margin: 0 0 24px;
-  font-size: 0.9rem;
-  color: #6b7079;
+  font-size: 0.85rem;
+  color: #575756;
 }
 
 .mp-link {
@@ -233,6 +237,7 @@
   border-radius: 999px;
   background: #253c7f;
   font-weight: 600;
+  font-size: 0.92rem;
   text-align: center;
   color: #ffffff;
   text-decoration: none;
@@ -240,7 +245,7 @@
 }
 
 .mp-link:hover {
-  background: #1b2c5e;
+  background: #4f8cb9;
 }
 
 .mp-cerrar:focus-visible,
@@ -267,6 +272,8 @@
   .mp-mapa {
     min-height: 0;
     padding: 64px 12px 12px;
+    border-right: 0;
+    border-bottom: 1px solid #e3e3e3;
   }
 
   .mp-svg {
@@ -279,7 +286,7 @@
   }
 
   .mp-titulo {
-    font-size: 2.4rem;
+    font-size: 1.9rem;
   }
 
   .mp-info {

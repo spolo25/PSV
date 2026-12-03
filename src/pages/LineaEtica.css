@@ -1,14 +1,16 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 /* ================================================================== */
-/* LÍNEA ÉTICA — Paleta oficial PSV                                    */
-/* #C0D3E9 #4F8CB9 #354080 #253C7F #777776 #F4F4F4                     */
+/* LÍNEA ÉTICA — Fondo blanco · Gris #575756 · Montserrat              */
+/* #C0D3E9 #4F8CB9 #354080 #253C7F #575756 #FFFFFF                     */
 /* ================================================================== */
 .etica-page {
   --azul: #253C7F;
   --azul-medio: #354080;
   --celeste: #4F8CB9;
   --celeste-claro: #C0D3E9;
-  --gris: #777776;
-  --gris-claro: #F4F4F4;
+  --gris: #575756;
+  --linea: #E3E3E3;
   --gradiente-a: linear-gradient(
     90deg,
     #C0D3E9 0%,
@@ -17,8 +19,9 @@
     #253C7F 95.94%
   );
   --sombra: 0 14px 36px rgba(37, 60, 127, 0.1);
+  --fuente: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 
-  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--fuente);
   color: var(--gris);
   background: #FFFFFF;
 }
@@ -30,19 +33,19 @@
 }
 
 /* ================================================================== */
-/* ENCABEZADO                                                          */
+/* ENCABEZADO (fondo blanco)                                           */
 /* ================================================================== */
 .etica-hero {
   position: relative;
   overflow: hidden;
   padding: clamp(40px, 6vw, 72px) 0 clamp(110px, 12vw, 150px);
-  background-color: var(--azul);
+  background-color: #FFFFFF;
+  /* Cuadrícula muy suave en azul */
   background-image:
-    radial-gradient(circle at 85% 30%, rgba(79, 140, 185, 0.35), transparent 55%),
-    linear-gradient(rgba(192, 211, 233, 0.07) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(192, 211, 233, 0.07) 1px, transparent 1px);
-  background-size: auto, 44px 44px, 44px 44px;
-  color: #FFFFFF;
+    linear-gradient(rgba(37, 60, 127, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(37, 60, 127, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px, 44px 44px;
+  color: var(--azul);
 }
 
 /* Franja inferior con el Gradiente A */
@@ -71,41 +74,41 @@
   align-items: center;
   gap: 10px;
   margin-bottom: 22px;
-  font-size: 0.92rem;
+  font-size: 0.88rem;
   font-weight: 500;
-  color: var(--celeste-claro);
+  color: var(--gris);
 }
 
 .etica-breadcrumb a {
-  color: var(--celeste-claro);
+  color: var(--gris);
   text-decoration: none;
   transition: color 0.2s ease;
 }
 
 .etica-breadcrumb a:hover {
-  color: #FFFFFF;
+  color: var(--celeste);
 }
 
 .etica-breadcrumb [aria-current="page"] {
   font-weight: 600;
-  color: #FFFFFF;
+  color: var(--azul);
 }
 
 .etica-hero h1 {
   margin: 0 0 18px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: clamp(3rem, 7vw, 5.2rem);
-  line-height: 0.95;
-  color: #FFFFFF;
+  font-family: var(--fuente);
+  font-weight: 800;
+  font-size: clamp(2.4rem, 5.4vw, 4.2rem);
+  line-height: 1.05;
+  color: var(--azul);
 }
 
 .etica-hero-intro {
   max-width: 560px;
   margin: 0 0 32px;
-  font-size: clamp(1.05rem, 1.6vw, 1.25rem);
-  line-height: 1.6;
-  color: var(--celeste-claro);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.7;
+  color: var(--gris);
 }
 
 .etica-hero-botones {
@@ -120,10 +123,11 @@
   gap: 10px;
   padding: 15px 26px;
   border-radius: 999px;
+  font-family: var(--fuente);
   font-weight: 600;
-  font-size: 1rem;
+  font-size: 0.95rem;
   text-decoration: none;
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .etica-boton svg {
@@ -136,15 +140,16 @@
   stroke-linejoin: round;
 }
 
+/* Botón principal: azul PSV (antes blanco sobre azul) */
 .etica-boton-claro {
-  background: #FFFFFF;
-  color: var(--azul);
-  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.22);
+  background: var(--azul);
+  color: #FFFFFF;
+  box-shadow: 0 10px 26px rgba(37, 60, 127, 0.25);
 }
 
 .etica-boton-claro:hover {
   transform: translateY(-2px);
-  background: var(--celeste-claro);
+  background: var(--celeste);
 }
 
 .etica-boton-claro:hover svg {
@@ -155,14 +160,16 @@
   50% { transform: translateY(3px); }
 }
 
+/* Botón secundario: borde azul */
 .etica-boton-borde {
-  border: 1.5px solid rgba(192, 211, 233, 0.6);
-  color: #FFFFFF;
+  border: 1.5px solid var(--azul);
+  color: var(--azul);
 }
 
 .etica-boton-borde:hover {
-  border-color: #FFFFFF;
-  background: rgba(255, 255, 255, 0.1);
+  border-color: var(--azul);
+  background: var(--azul);
+  color: #FFFFFF;
 }
 
 /* Sellos: Confidencial · Anónimo · Sin represalias */
@@ -180,8 +187,8 @@
   align-items: center;
   gap: 8px;
   font-weight: 500;
-  font-size: 0.92rem;
-  color: #FFFFFF;
+  font-size: 0.88rem;
+  color: var(--gris);
 }
 
 .etica-sellos svg {
@@ -206,7 +213,7 @@
 .etica-hero-escudo svg {
   width: min(100%, 280px);
   height: auto;
-  filter: drop-shadow(0 24px 40px rgba(0, 0, 0, 0.3));
+  filter: drop-shadow(0 24px 40px rgba(37, 60, 127, 0.2));
   animation: etica-flotar 6s ease-in-out infinite;
 }
 
@@ -214,15 +221,16 @@
   50% { transform: translateY(-10px); }
 }
 
+/* Colores del escudo ajustados para el fondo blanco */
 .etica-escudo-aro {
-  fill: rgba(255, 255, 255, 0.08);
-  stroke: rgba(192, 211, 233, 0.5);
+  fill: rgba(192, 211, 233, 0.3);
+  stroke: var(--celeste);
   stroke-width: 2;
 }
 
 .etica-escudo-check {
   fill: none;
-  stroke: #FFFFFF;
+  stroke: var(--azul);
   stroke-width: 12;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -254,6 +262,7 @@
 .etica-principio {
   position: relative;
   padding: 30px 28px 32px;
+  border: 1px solid var(--linea);
   border-radius: 18px;
   background: #FFFFFF;
   box-shadow: var(--sombra);
@@ -320,26 +329,26 @@
 }
 
 .etica-principio-num {
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: 2.4rem;
+  font-family: var(--fuente);
+  font-weight: 800;
+  font-size: 2rem;
   line-height: 1;
   color: var(--celeste-claro);
 }
 
 .etica-principio h2 {
   margin: 0 0 10px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: var(--fuente);
   font-weight: 700;
-  font-size: 1.7rem;
-  line-height: 1.1;
+  font-size: 1.3rem;
+  line-height: 1.2;
   color: var(--azul);
 }
 
 .etica-principio p {
   margin: 0;
-  font-size: 1rem;
-  line-height: 1.65;
+  font-size: 0.95rem;
+  line-height: 1.7;
   color: var(--gris);
 }
 
@@ -350,8 +359,10 @@
   padding: clamp(64px, 8vw, 100px) 0;
 }
 
+/* Antes gris claro: ahora blanco, separado con una línea fina */
 .etica-seccion-gris {
-  background: var(--gris-claro);
+  background: #FFFFFF;
+  border-top: 1px solid var(--linea);
 }
 
 .etica-kicker {
@@ -360,7 +371,7 @@
   gap: 12px;
   margin: 0 0 14px;
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--celeste);
@@ -386,10 +397,10 @@
 
 .etica-titulo {
   margin: 0 0 28px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: clamp(2rem, 3.8vw, 2.9rem);
-  line-height: 1.05;
+  font-family: var(--fuente);
+  font-weight: 800;
+  font-size: clamp(1.7rem, 3.2vw, 2.4rem);
+  line-height: 1.15;
   color: var(--azul);
 }
 
@@ -419,8 +430,8 @@
   border-radius: 12px;
   background: #FFFFFF;
   font-weight: 500;
-  font-size: 0.97rem;
-  line-height: 1.35;
+  font-size: 0.92rem;
+  line-height: 1.4;
   color: var(--azul);
   transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
@@ -454,6 +465,7 @@
 /* ---------- ¿Cómo atendemos tu reporte? ---------- */
 .etica-pasos-caja {
   padding: clamp(28px, 3vw, 40px);
+  border: 1px solid var(--linea);
   border-radius: 20px;
   background: #FFFFFF;
   box-shadow: var(--sombra);
@@ -506,25 +518,25 @@
   border-radius: 50%;
   background: var(--azul);
   box-shadow: 0 0 0 2px var(--celeste-claro);
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: var(--fuente);
   font-weight: 700;
-  font-size: 1.25rem;
+  font-size: 1rem;
   color: #FFFFFF;
 }
 
 .etica-pasos h3 {
   margin: 8px 0 4px;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: var(--fuente);
   font-weight: 700;
-  font-size: 1.4rem;
-  line-height: 1.1;
+  font-size: 1.1rem;
+  line-height: 1.25;
   color: var(--azul);
 }
 
 .etica-pasos p {
   margin: 0;
-  font-size: 0.98rem;
-  line-height: 1.6;
+  font-size: 0.93rem;
+  line-height: 1.65;
   color: var(--gris);
 }
 
@@ -543,8 +555,8 @@
 
 .etica-reportar-header > p:last-child {
   margin: 0;
-  font-size: 1.08rem;
-  line-height: 1.65;
+  font-size: 1.02rem;
+  line-height: 1.7;
   color: var(--gris);
 }
 
@@ -553,6 +565,7 @@
   max-width: 920px;
   margin: 0 auto;
   padding: clamp(10px, 1.5vw, 18px);
+  border: 1px solid var(--linea);
   border-radius: 22px;
   background: #FFFFFF;
   box-shadow: 0 20px 50px rgba(37, 60, 127, 0.14);
@@ -573,7 +586,7 @@
   position: relative;
   height: clamp(640px, 90vh, 1000px);
   border-radius: 14px;
-  background: var(--gris-claro);
+  background: #FFFFFF;
   overflow: hidden;
 }
 
@@ -593,7 +606,7 @@
   justify-content: center;
   gap: 14px;
   font-weight: 500;
-  color: var(--azul);
+  color: var(--gris);
 }
 
 .etica-iframe-cargando p {
@@ -634,6 +647,7 @@
   text-decoration: none;
   color: var(--azul);
   font-weight: 600;
+  font-size: 0.95rem;
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
@@ -656,12 +670,12 @@
 .etica-alternativa span {
   display: flex;
   flex-direction: column;
-  line-height: 1.3;
+  line-height: 1.35;
 }
 
 .etica-alternativa small {
   font-weight: 500;
-  font-size: 0.82rem;
+  font-size: 0.78rem;
   color: var(--gris);
 }
 

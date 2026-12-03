@@ -81,15 +81,17 @@ function Clientes() {
 }
 
 /* ================================================================== */
-/* ESTILOS — Paleta oficial PSV                                        */
+/* ESTILOS — Paleta oficial PSV · Fondo blanco · Gris #575756 · Montserrat */
 /* ================================================================== */
 const estilos = `
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 .cli {
   position: relative;
   padding: clamp(64px, 8vw, 100px) 0;
   overflow: hidden;
   background: #ffffff;
-  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 }
 
 .cli-container {
@@ -114,7 +116,7 @@ const estilos = `
   gap: 12px;
   margin: 0 0 14px;
   font-weight: 600;
-  font-size: 0.85rem;
+  font-size: 0.8rem;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   color: #4f8cb9;
@@ -130,16 +132,17 @@ const estilos = `
 
 .cli .cli-header h2 {
   margin: 0;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  font-weight: 700;
-  font-size: clamp(2.2rem, 4.5vw, 3.4rem);
-  line-height: 1;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3.6vw, 2.8rem);
+  line-height: 1.1;
   text-align: center;
   color: #253c7f;
 }
 
+/* Segunda parte del título: gris de la paleta */
 .cli .cli-header h2 span {
-  color: #4f8cb9;
+  color: #575756;
 }
 
 /* Oculto visualmente, pero lo leen los lectores de pantalla */
@@ -159,6 +162,7 @@ const estilos = `
   position: relative;
   overflow: hidden;
   padding: 28px 0;
+  background: #ffffff;
   border-top: 1px solid #ececec;
   border-bottom: 1px solid #ececec;
   -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
@@ -241,12 +245,12 @@ const estilos = `
   inset: 0;
   align-items: center;
   justify-content: center;
-  font-family: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
+  font-family: "Montserrat", "Helvetica Neue", Arial, sans-serif;
   font-weight: 700;
-  font-size: 1.5rem;
-  line-height: 1.1;
+  font-size: 1.15rem;
+  line-height: 1.2;
   text-align: center;
-  color: #253c7f;
+  color: #575756;
 }
 
 /* ---------- Celular ---------- */
@@ -260,6 +264,10 @@ const estilos = `
   .cli-marco {
     width: 156px;
     height: 80px;
+  }
+
+  .cli-logo-texto {
+    font-size: 0.95rem;
   }
 }
 

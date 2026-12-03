@@ -95,17 +95,24 @@ const t = EN
     };
 
 /* ------------------------------------------------------------------ */
-/* ESTILOS (van dentro del mismo archivo)                              */
+/* ESTILOS — Fondo blanco · Gris #575756 · Montserrat                  */
 /* ------------------------------------------------------------------ */
 const ESTILOS = `
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
+
 .nos-page {
   --psv-azul: #253c7f;
   --psv-azul-medio: #354080;
   --psv-celeste: #4f8cb9;
   --psv-celeste-claro: #c0d3e9;
-  --psv-gris: #777776;
-  --psv-gris-claro: #f4f4f4;
-  --psv-texto: #4a4a4a;
+  --psv-gris: #575756;
+  --psv-texto: #575756;
+  --psv-linea: #e3e3e3;
+  --psv-fuente: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
+  background: #ffffff;
+  color: var(--psv-texto);
+  font-family: var(--psv-fuente);
 }
 
 .nos-container {
@@ -118,9 +125,10 @@ const ESTILOS = `
   align-items: center;
   gap: 12px;
   margin: 0 0 14px;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
   color: var(--psv-celeste);
 }
 
@@ -135,7 +143,7 @@ const ESTILOS = `
   color: rgba(255, 255, 255, 0.85);
 }
 
-/* ---------- Encabezado (sin azul sobre la foto) ---------- */
+/* ---------- Encabezado con foto ---------- */
 .nos-hero {
   position: relative;
   display: flex;
@@ -192,19 +200,20 @@ const ESTILOS = `
 }
 
 .nos-hero h1 {
-  max-width: 14ch;
+  max-width: 16ch;
   margin: 0 0 22px;
-  font-size: clamp(44px, 6vw, 76px);
-  line-height: 0.98;
-  font-weight: 700;
+  font-family: var(--psv-fuente);
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: 1.05;
+  font-weight: 800;
   text-shadow: 0 2px 18px rgba(0, 0, 0, 0.25);
 }
 
 .nos-hero-intro {
   max-width: 52ch;
   margin: 0 0 34px;
-  font-size: 17px;
-  line-height: 1.65;
+  font-size: 16px;
+  line-height: 1.7;
   color: rgba(255, 255, 255, 0.9);
 }
 
@@ -218,11 +227,12 @@ const ESTILOS = `
   display: inline-flex;
   align-items: center;
   padding: 14px 26px;
-  font-size: 15px;
+  font-family: var(--psv-fuente);
+  font-size: 14px;
   font-weight: 600;
   text-decoration: none;
   border: 1.5px solid #fff;
-  transition: background-color 0.2s, color 0.2s;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
 }
 
 .nos-btn-solido {
@@ -277,21 +287,23 @@ const ESTILOS = `
 }
 
 .nos-stat-num {
-  font-size: 40px;
-  font-weight: 700;
+  font-family: var(--psv-fuente);
+  font-size: 34px;
+  font-weight: 800;
   line-height: 1;
 }
 
 .nos-stat-texto {
   max-width: 12ch;
-  font-size: 14px;
-  line-height: 1.3;
+  font-size: 13px;
+  line-height: 1.35;
   color: rgba(255, 255, 255, 0.8);
 }
 
-/* ---------- ¿Quiénes somos? ---------- */
+/* ---------- ¿Quiénes somos? (fondo blanco) ---------- */
 .nos-quienes {
   padding: 110px 0;
+  background: #ffffff;
 }
 
 .nos-quienes-grid {
@@ -303,16 +315,18 @@ const ESTILOS = `
 
 .nos-quienes-texto h2 {
   margin: 0 0 24px;
-  font-size: clamp(34px, 3.6vw, 46px);
-  line-height: 1.05;
+  font-family: var(--psv-fuente);
+  font-weight: 800;
+  font-size: clamp(28px, 3vw, 38px);
+  line-height: 1.15;
   color: var(--psv-azul);
 }
 
 .nos-quienes-texto p {
   max-width: 56ch;
   margin: 0 0 16px;
-  font-size: 16px;
-  line-height: 1.75;
+  font-size: 15px;
+  line-height: 1.8;
   color: var(--psv-texto);
 }
 
@@ -322,13 +336,14 @@ const ESTILOS = `
   margin: 30px 0 0;
   padding: 26px 0 0;
   list-style: none;
-  border-top: 1px solid #e3e7ef;
+  border-top: 1px solid var(--psv-linea);
 }
 
 .nos-puntos li {
   display: flex;
   align-items: center;
   gap: 14px;
+  font-size: 15px;
   font-weight: 600;
   color: var(--psv-azul);
 }
@@ -339,7 +354,7 @@ const ESTILOS = `
   height: 28px;
   padding: 5px;
   border-radius: 50%;
-  background: #e8f0f8;
+  background: rgba(192, 211, 233, 0.45);
   fill: none;
   stroke: var(--psv-celeste);
   stroke-width: 2.4;
@@ -421,17 +436,17 @@ const ESTILOS = `
 }
 
 .nos-ing figcaption strong {
-  font-size: 16px;
-  line-height: 1.2;
+  font-size: 15px;
+  line-height: 1.25;
 }
 
 .nos-ing figcaption span {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--psv-celeste-claro);
 }
 
 .nos-ing:not(.is-grande) figcaption strong {
-  font-size: 14px;
+  font-size: 13px;
 }
 
 /* Tarjeta flotante (debajo del mosaico, sin tapar los nombres) */
@@ -445,6 +460,7 @@ const ESTILOS = `
   gap: 14px;
   padding: 16px 22px 16px 16px;
   background: #fff;
+  border: 1px solid var(--psv-linea);
   border-left: 4px solid var(--psv-celeste);
   box-shadow: 0 18px 40px rgba(37, 60, 127, 0.18);
 }
@@ -470,12 +486,12 @@ const ESTILOS = `
 
 .nos-sello strong {
   display: block;
-  font-size: 15px;
+  font-size: 14px;
   color: var(--psv-azul);
 }
 
 .nos-sello small {
-  font-size: 12.5px;
+  font-size: 12px;
   color: var(--psv-gris);
 }
 

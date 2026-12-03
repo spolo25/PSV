@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
 
 .cp-page {
   /* Paleta oficial PSV */
@@ -7,16 +7,18 @@
   --cp-accent: #4f8cb9;
   --cp-light: #c0d3e9;
   --cp-deep: #1b2c5e;
-  --cp-gray: #777776;
+  --cp-gray: #575756;
   --cp-bg: #f4f4f4;
   --cp-line: #dcdcdc;
   --cp-gradient: linear-gradient(135deg, #c0d3e9 0%, #4f8cb9 29%, #354080 68%, #253c7f 96%);
 
-  --cp-display: "Barlow Condensed", "Arial Narrow", Arial, sans-serif;
-  --cp-body: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  /* Tipografía: Montserrat */
+  --cp-display: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+  --cp-body: "Montserrat", "Helvetica Neue", Arial, sans-serif;
 
   font-family: var(--cp-body);
   background: #ffffff;
+  min-height: 100vh;
 }
 
 .cp-page *,
@@ -36,21 +38,27 @@
   padding: 0 clamp(20px, 5vw, 56px);
 }
 
-/* ---------- Cabecera ---------- */
+/* ---------- Títulos en dos colores (azul + gris) ---------- */
+.cp-titulo {
+  margin: 0 0 20px;
+  font-family: var(--cp-display);
+  font-weight: 800;
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  line-height: 1.1;
+  color: var(--cp-primary);
+}
+
+.cp-titulo-gris {
+  display: block;
+  color: var(--cp-gray);
+}
+
+/* ---------- Cabecera (fondo blanco) ---------- */
 .cp-hero {
   position: relative;
   overflow: hidden;
-  background: var(--cp-deep);
-  color: #ffffff;
-}
-
-.cp-hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(circle at 85% 20%, rgba(79, 140, 185, 0.45), transparent 55%),
-    radial-gradient(circle at 10% 90%, rgba(53, 64, 128, 0.6), transparent 50%);
+  background: #ffffff;
+  color: var(--cp-primary);
 }
 
 .cp-hero::after {
@@ -74,8 +82,8 @@
   display: flex;
   gap: 10px;
   margin-bottom: 28px;
-  font-size: 0.95rem;
-  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  color: var(--cp-gray);
 }
 
 .cp-breadcrumb a {
@@ -84,11 +92,11 @@
 }
 
 .cp-breadcrumb a:hover {
-  color: var(--cp-light);
+  color: var(--cp-accent);
 }
 
 .cp-breadcrumb [aria-current="page"] {
-  color: var(--cp-light);
+  color: var(--cp-primary);
   font-weight: 600;
 }
 
@@ -98,9 +106,9 @@
   gap: 14px;
   margin: 0 0 18px;
   font-weight: 600;
-  font-size: 0.9rem;
+  font-size: 0.8rem;
   letter-spacing: 0.14em;
-  color: var(--cp-light);
+  color: var(--cp-accent);
 }
 
 .cp-eyebrow::before {
@@ -110,21 +118,23 @@
   background: var(--cp-accent);
 }
 
+/* Montserrat es más ancha que Barlow Condensed: tamaño ajustado */
 .cp-hero h1 {
-  max-width: 14ch;
+  max-width: 16ch;
   margin: 0 0 20px;
   font-family: var(--cp-display);
-  font-weight: 700;
-  font-size: clamp(2.8rem, 6.5vw, 5rem);
-  line-height: 0.95;
+  font-weight: 800;
+  font-size: clamp(2.2rem, 5vw, 3.8rem);
+  line-height: 1.05;
+  color: var(--cp-primary);
 }
 
 .cp-hero-texto {
   max-width: 52ch;
   margin: 0;
-  font-size: 1.15rem;
-  line-height: 1.6;
-  color: rgba(255, 255, 255, 0.86);
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--cp-gray);
 }
 
 /* ---------- Datos de contacto ---------- */
@@ -191,7 +201,7 @@
 }
 
 .cp-dato-label {
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 500;
   color: var(--cp-gray);
   transition: color 200ms ease;
@@ -200,8 +210,8 @@
 .cp-dato-valor {
   font-family: var(--cp-display);
   font-weight: 700;
-  font-size: 1.35rem;
-  line-height: 1.1;
+  font-size: 1.1rem;
+  line-height: 1.25;
   color: var(--cp-primary);
   overflow-wrap: anywhere;
   transition: color 200ms ease;

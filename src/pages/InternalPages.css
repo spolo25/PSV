@@ -1,37 +1,67 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap");
 
+/* ================================================================== */
+/* Páginas internas — Fondo blanco · Gris #575756 · Montserrat         */
+/* ================================================================== */
 .psv-page {
+  /* Paleta oficial PSV */
+  --pg-primary: #253c7f;
+  --pg-mid: #354080;
+  --pg-accent: #4f8cb9;
+  --pg-light: #c0d3e9;
+  --pg-deep: #1b2c5e;
+  --pg-gray: #575756;
+  --pg-line: #e3e3e3;
+  --pg-gradient: linear-gradient(90deg, #c0d3e9 0%, #4f8cb9 29%, #354080 68%, #253c7f 96%);
+  --pg-font: "Montserrat", "Helvetica Neue", Arial, sans-serif;
+
   min-height: 70vh;
-  color: #183047;
-  background: #fff;
+  color: var(--pg-gray);
+  background: #ffffff;
+  font-family: var(--pg-font);
 }
 
 .psv-page-hero {
+  position: relative;
   padding: 120px 8% 85px;
-  background: #f1f5f8;
-  border-bottom: 1px solid #e0e8ee;
+  background: #ffffff;
+  border-bottom: 1px solid var(--pg-line);
+}
+
+/* Línea con el degradado de la marca al pie de la cabecera */
+.psv-page-hero::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 4px;
+  background: var(--pg-gradient);
 }
 
 .psv-eyebrow {
   display: inline-block;
   margin-bottom: 16px;
-  color: #0089ad;
+  color: var(--pg-accent);
   font-size: 0.76rem;
-  font-weight: 800;
+  font-weight: 700;
   letter-spacing: 0.14em;
 }
 
 .psv-page-hero h1 {
   max-width: 850px;
   margin: 0 0 20px;
-  color: #12304a;
-  font-size: clamp(2.3rem, 5vw, 4.5rem);
-  line-height: 1.08;
+  color: var(--pg-primary);
+  font-family: var(--pg-font);
+  font-weight: 800;
+  font-size: clamp(2.1rem, 4.5vw, 3.8rem);
+  line-height: 1.1;
 }
 
 .psv-page-hero p {
   max-width: 720px;
-  color: #5c6e7d;
-  font-size: 1.08rem;
+  color: var(--pg-gray);
+  font-size: 1.05rem;
   line-height: 1.8;
 }
 
@@ -42,12 +72,15 @@
 }
 
 .psv-page-content h2 {
-  color: #12304a;
-  font-size: clamp(1.6rem, 3vw, 2.4rem);
+  color: var(--pg-primary);
+  font-family: var(--pg-font);
+  font-weight: 800;
+  font-size: clamp(1.5rem, 2.8vw, 2.2rem);
+  line-height: 1.2;
 }
 
 .psv-page-content p {
-  color: #607080;
+  color: var(--pg-gray);
   line-height: 1.8;
 }
 
@@ -70,7 +103,7 @@
   flex-wrap: wrap;
   gap: 18px;
   margin: 28px 0;
-  color: #183047;
+  color: var(--pg-primary);
   font-weight: 700;
 }
 
@@ -81,16 +114,17 @@
   gap: 12px;
   padding: 15px 22px;
   border: 0;
-  background: #087fa3;
-  color: #fff;
-  font-weight: 700;
+  background: var(--pg-primary);
+  color: #ffffff;
+  font-family: var(--pg-font);
+  font-weight: 600;
   text-decoration: none;
   cursor: pointer;
   transition: background 0.2s ease;
 }
 
 .psv-button:hover {
-  background: #075d7a;
+  background: var(--pg-accent);
 }
 
 .psv-solutions-list {
@@ -101,8 +135,8 @@
 
 .psv-service-item {
   padding: 32px;
-  border: 1px solid #e0e8ee;
-  background: #fff;
+  border: 1px solid var(--pg-line);
+  background: #ffffff;
   transition:
     transform 0.2s ease,
     box-shadow 0.2s ease;
@@ -110,18 +144,23 @@
 
 .psv-service-item:hover {
   transform: translateY(-4px);
-  box-shadow: 0 15px 35px #17334b12;
+  box-shadow: 0 15px 35px rgba(27, 44, 94, 0.1);
 }
 
 .psv-service-item h2 {
-  font-size: 1.5rem;
+  font-size: 1.3rem;
 }
 
 .psv-service-item a,
 .psv-publication-card a {
-  color: #087fa3;
+  color: var(--pg-accent);
   font-weight: 700;
   text-decoration: none;
+}
+
+.psv-service-item a:hover,
+.psv-publication-card a:hover {
+  color: var(--pg-primary);
 }
 
 .psv-news-list {
@@ -135,7 +174,7 @@
   gap: 32px;
   align-items: center;
   padding-bottom: 30px;
-  border-bottom: 1px solid #e0e8ee;
+  border-bottom: 1px solid var(--pg-line);
 }
 
 .psv-publication-card img {
@@ -145,7 +184,7 @@
 }
 
 .psv-publication-card h2 {
-  font-size: 1.7rem;
+  font-size: 1.45rem;
 }
 
 .psv-contact-layout {
@@ -163,9 +202,9 @@
 
 .psv-contact-form label {
   margin-top: 8px;
-  color: #183047;
-  font-size: 0.9rem;
-  font-weight: 700;
+  color: var(--pg-gray);
+  font-size: 0.88rem;
+  font-weight: 600;
 }
 
 .psv-contact-form input,
@@ -173,17 +212,17 @@
   width: 100%;
   box-sizing: border-box;
   padding: 14px 15px;
-  border: 1px solid #d5dfe7;
+  border: 1px solid #dcdcdc;
   border-radius: 2px;
-  background: #fff;
-  color: #183047;
+  background: #ffffff;
+  color: var(--pg-deep);
   font: inherit;
 }
 
 .psv-contact-form input:focus,
 .psv-contact-form textarea:focus {
-  outline: 2px solid #087fa355;
-  border-color: #087fa3;
+  outline: 2px solid rgba(79, 140, 185, 0.35);
+  border-color: var(--pg-primary);
 }
 
 .psv-contact-form textarea {
@@ -191,7 +230,7 @@
 }
 
 .psv-contact-form small {
-  color: #70808e;
+  color: var(--pg-gray);
   line-height: 1.6;
 }
 
