@@ -3,7 +3,7 @@ import type { ChangeEvent, FormEvent } from "react";
 import { Link } from "react-router-dom";
 
 // 👉 La misma clave de Web3Forms que usas en Contacto.tsx
-const WEB3FORMS_KEY = "TU_ACCESS_KEY_AQUI";
+const WEB3FORMS_KEY = "4a3d0652-6db8-4376-a078-fefbf3c87403";
 
 const TELEFONO = "(01) 372 1145";
 const TELEFONO_LINK = "tel:+5113721145";
