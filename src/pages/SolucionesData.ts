@@ -88,6 +88,27 @@ export const soluciones: Solucion[] = [
     ],
     aplicaciones: ["Recalce de cimentaciones", "Accesos restringidos", "Refuerzo estructural", "Terrenos con roca"],
   },
+    {
+    slug: "tablestacas",
+    titulo: "Tablestacas",
+    imagen: "/proyectos/tablestacas-defensa-rio-piura-2021/1.jpg",
+    imagenDestacada: "/proyectos/tablestacas-sauce-tarapoto-2026/1.jpg",
+    pieDeFoto: "Hincado de tablestacas en Sauce, Tarapoto.",
+    descripcion:
+      "Muros de perfiles de acero hincados en el terreno para contener suelo y agua en excavaciones, riberas y obras portuarias.",
+    parrafos: [
+      "Las tablestacas son perfiles de acero que se unen entre sí por sus bordes y se hincan en el terreno hasta formar un muro continuo. Ese muro contiene el empuje del suelo y del agua, por lo que se usa tanto en obras temporales como en estructuras permanentes.",
+      "Se instalan con rapidez y sin necesidad de excavar previamente, lo que las hace ideales para trabajos junto a ríos, en el mar o en zonas con napa freática alta. Además, en obras temporales pueden extraerse y reutilizarse.",
+    ],
+    aplicaciones: [
+      "Defensas ribereñas y encauzamiento de ríos",
+      "Muros de contención permanentes",
+      "Sostenimiento de excavaciones y sótanos",
+      "Muelles y obras portuarias",
+      "Ataguías para trabajar en seco dentro del agua",
+      "Canales y obras hidráulicas",
+    ],
+  },
   {
     slug: "ensayos-de-pilotes",
     titulo: "Ensayos para pilotes",

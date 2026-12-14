@@ -1434,3 +1434,8 @@
   opacity: 1;
   visibility: visible;
 }
+/* Título de "Nuestra propuesta de valor" fijo en su lugar */
+.propuesta-valor .propuesta-valor-header {
+  position: static;
+  top: auto;
+}

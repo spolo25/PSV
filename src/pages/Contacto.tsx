@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { ChangeEvent, FormEvent } from "react";
 
 // 👉 Pega aquí tu Access Key de Web3Forms
-const WEB3FORMS_KEY = "TU_ACCESS_KEY_AQUI";
+const WEB3FORMS_KEY = "4a3d0652-6db8-4376-a078-fefbf3c87403";
 
 type FormData = {
   nombre: string;

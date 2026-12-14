@@ -13,3 +13,6 @@ body {
   background: #ffffff;
   color: #111111;
 }
+html {
+  scroll-behavior: smooth;
+}

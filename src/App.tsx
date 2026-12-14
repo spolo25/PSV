@@ -5,7 +5,7 @@ import Header from "./components/Header";
 import Hero from "./components/Hero";
 import VideoSection from "./components/VideoSection";
 import Footer from "./pages/Footer";
-
+import TrabajaConNosotrosPage from "./pages/TrabajaConNosotrosPage";
 import NosotrosPage from "./pages/NosotrosPage";
 import SolucionesPage from "./pages/Soluciones";
 import ProjectsPage from "./pages/ProjectsPage";
@@ -15,6 +15,7 @@ import PublicacionDetallePage from "./pages/PublicacionDetallePage"; // 👉 nue
 import ContactoPage from "./pages/ContactoPage";
 import ObrasPorSolucion from "./pages/ObrasPorSolucion";
 import LineaEtica from "./pages/LineaEtica";
+import ScrollToTop from "./pages/ScrollToTop";
 import "./App.css";
 
 function HomePage() {
@@ -55,6 +56,7 @@ function AnimatedRoutes() {
           <Route path="/publicaciones/:slug" element={<PublicacionDetallePage />} /> {/* 👉 nuevo */}
           <Route path="/contactanos" element={<ContactoPage />} />
           <Route path="/linea-etica" element={<LineaEtica />} />
+          <Route path="/trabaja-con-nosotros" element={<TrabajaConNosotrosPage />} />
           <Route
             path="*"
             element={
@@ -73,6 +75,8 @@ function AnimatedRoutes() {
 function App() {
   return (
     <BrowserRouter>
+    <ScrollToTop />
+
       <Header />
       <AnimatedRoutes />
       <Footer />

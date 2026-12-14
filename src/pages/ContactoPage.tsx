@@ -135,6 +135,23 @@ function ContactoPage() {
               Cuéntanos sobre tu proyecto y te ayudaremos a encontrar la
               solución de cimentación más adecuada.
             </p>
+            <Link to="/trabaja-con-nosotros" className="cpg-trabaja">
+                          <span className="cpg-trabaja-icono" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <rect x="3" y="7" width="18" height="13" rx="2" />
+                  <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18" />
+                </svg>
+              </span>
+              <span className="cpg-trabaja-texto">
+                <strong>¿Deseas trabajar con nosotros?</strong>
+                <small>Envía tu postulación</small>
+              </span>
+              <span className="cpg-trabaja-flecha" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path d="M5 12h14M13 6l6 6-6 6" />
+                                  </svg>
+              </span>
+            </Link>
           </div>
         </section>
 
@@ -381,7 +398,7 @@ function ContactoPage() {
           </div>
         </section>
 
-        
+
       </main>
     </>
   );
@@ -510,7 +527,78 @@ const estilos = `
   line-height: 1.6;
   color: rgba(255, 255, 255, 0.86);
 }
+/* ---------- Botón "¿Deseas trabajar con nosotros?" ---------- */
+.cpg-trabaja {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 32px;
+  padding: 12px 14px 12px 12px;
+  border: 1.5px solid rgba(192, 211, 233, 0.45);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #FFFFFF;
+  text-decoration: none;
+  backdrop-filter: blur(4px);
+  transition: background 200ms ease, border-color 200ms ease, transform 200ms ease;
+}
 
+.cpg-trabaja:hover {
+  border-color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.16);
+  transform: translateY(-2px);
+}
+
+.cpg-trabaja-icono {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #4F8CB9;
+}
+
+.cpg-trabaja-icono svg,
+.cpg-trabaja-flecha svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #FFFFFF;
+  stroke-width: 1.9;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.cpg-trabaja-texto {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.cpg-trabaja-texto strong {
+  font-weight: 600;
+  font-size: 1.02rem;
+}
+
+.cpg-trabaja-texto small {
+  font-size: 0.85rem;
+  color: #C0D3E9;
+}
+
+.cpg-trabaja-flecha {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  margin-left: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  transition: transform 200ms ease;
+}
+
+.cpg-trabaja:hover .cpg-trabaja-flecha {
+  transform: translateX(3px);
+}
 /* ---------- Grid principal ---------- */
 .cpg-main {
   position: relative;

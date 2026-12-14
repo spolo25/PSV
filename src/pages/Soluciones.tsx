@@ -71,8 +71,8 @@ const t = EN
       kicker: "Our solutions",
       titulo1: "We offer specialized solutions",
       titulo2: "in deep foundations",
-            ver: "View",
-      verDe: "View",
+      ver: "View",
+      verDe: "Learn more about",
       kickerEnsayos: "Quality control",
       tituloEnsayos1: "Types of",
       tituloEnsayos2: "pile tests",
@@ -85,8 +85,8 @@ const t = EN
       kicker: "Nuestras soluciones",
       titulo1: "Ofrecemos soluciones especializadas",
       titulo2: "en cimentación profunda",
-            ver: "Ver",
-      verDe: "Ver",
+      ver: "Ver",
+      verDe: "Ver más sobre",
       kickerEnsayos: "Control de calidad",
       tituloEnsayos1: "Tipos de",
       tituloEnsayos2: "ensayos para pilotes",
@@ -96,8 +96,15 @@ const t = EN
       verMasDe: "Ver más sobre",
     };
 
-// Las 6 soluciones de arriba (sin los ensayos)
-const solucionesPrincipales = soluciones.filter((s) => !s.esEnsayo);
+/* ------------------------------------------------------------------ */
+/* Soluciones principales: sin ensayos (quedan 5: 3 arriba y 2 abajo)  */
+/* ------------------------------------------------------------------ */
+const SLUGS_OCULTOS = ["ensayos-de-pilotes", "ensayos-para-pilotes"];
+
+const solucionesPrincipales = soluciones.filter((s: Solucion) => {
+  const esEnsayo = (s as Solucion & { esEnsayo?: boolean }).esEnsayo === true;
+  return !esEnsayo && !SLUGS_OCULTOS.includes(s.slug);
+});
 
 function SolucionesInicio() {
   return (
@@ -183,7 +190,9 @@ function SolucionesInicio() {
                         e.currentTarget.style.display = "none";
                       }}
                     />
-                    <span className="ensayo-numero">{String(i + 1).padStart(2, "0")}</span>
+                    <span className="ensayo-numero">
+                      {String(i + 1).padStart(2, "0")}
+                    </span>
                   </Link>
 
                   <div className="solucion-contenido ensayo-contenido">
