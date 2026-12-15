@@ -61,52 +61,8 @@ export const projects: Project[] = [
       "/proyectos/preexcavados-sauce-tarapoto-2026/3.jpg",
     ],
   },
-    {
-    slug: "preexcavados-chiquimayo-llapamayo-2023",
-    title: "Pilotes pre-excavados – Puentes Chiquimayo y Llapamayo",
-    category: "pre-excavados",
-    location: "Melgar, Puno, Perú",
-    summary:
-      "Cimentación profunda con pilotes pre-excavados para los puentes Chiquimayo y Llapamayo, en el altiplano de Puno.",
-    // 👉 Revisar con el área técnica: cliente, número de pilotes, diámetro, profundidad, etc.
-    description:
-      "En 2023 ejecutamos la cimentación con pilotes pre-excavados para los puentes Chiquimayo y Llapamayo, en la provincia de Melgar, Puno. Los pilotes, vaciados in situ, transmiten las cargas de los puentes a estratos profundos y resistentes del cauce. La obra se realizó a casi 4 000 m s. n. m., con perforadoras propias y personal especializado, en las exigentes condiciones climáticas del altiplano.",
-    year: "2023",
-    services: [
-      "Pilotes pre-excavados vaciados in situ",
-      "Cimentación de puentes",
-      "Trabajos a gran altitud",
-    ],
-    cover: "/proyectos/preexcavados-chiquimayo-llapamayo-2023/1.jpg",
-    gallery: [
-      "/proyectos/preexcavados-chiquimayo-llapamayo-2023/1.jpg",
-      "/proyectos/preexcavados-chiquimayo-llapamayo-2023/2.jpg",
-      "/proyectos/preexcavados-chiquimayo-llapamayo-2023/3.jpg",
-    ],
-  },
-    {
-    slug: "preexcavados-puente-jorge-chavez-uchiza-2023",
-    title: "Pilotes pre-excavados – Puente Jorge Chávez, Uchiza",
-    category: "pre-excavados",
-    location: "Uchiza, San Martín, Perú",
-    summary:
-      "Cimentación profunda con pilotes pre-excavados para el Puente Jorge Chávez, en Uchiza.",
-    // 👉 Revisar con el área técnica: cliente, número de pilotes, diámetro, profundidad, etc.
-    description:
-      "En 2023 ejecutamos la cimentación con pilotes pre-excavados para el Puente Jorge Chávez, en Uchiza, región San Martín. Los pilotes, vaciados in situ, transmiten las cargas del puente a estratos profundos y resistentes del cauce del río. La obra implicó movilizar perforadoras y grúas propias a la selva y trabajar dentro del cauce, demostrando nuestra capacidad de acceso para llegar a cada proyecto, donde se encuentre.",
-    year: "2023",
-    services: [
-      "Pilotes pre-excavados vaciados in situ",
-      "Cimentación de puentes",
-      "Trabajos en cauce de río",
-    ],
-    cover: "/proyectos/preexcavados-puente-jorge-chavez-uchiza-2023/1.jpg",
-    gallery: [
-      "/proyectos/preexcavados-puente-jorge-chavez-uchiza-2023/1.jpg",
-      "/proyectos/preexcavados-puente-jorge-chavez-uchiza-2023/2.jpg",
-      "/proyectos/preexcavados-puente-jorge-chavez-uchiza-2023/3.jpg",
-    ],
-  },
+    
+    
   {
     slug: "preexcavados-iep-glorioso-sjl-2025",
     title: "Pilotes pre-excavados – I.E.P. Glorioso, San Juan de Lurigancho",
@@ -297,6 +253,29 @@ export const projects: Project[] = [
       "/proyectos/tablestacas-defensa-rio-piura-2021/3.jpg",
     ],
   },
+    {
+    slug: "tablestacas-costa-verde-2021",
+    title: "Tablestacado – Costa Verde, Lima",
+    category: "tablestacas",
+    location: "Costa Verde, Lima, Perú",
+    summary:
+      "Hincado de tablestacas metálicas a orillas del mar para las obras de la Costa Verde, en Lima.",
+    // 👉 Revisar con el área técnica: tramo, cliente, longitud del tablestacado, cantidad de tablestacas, etc.
+    description:
+      "En 2021 ejecutamos el tablestacado para las obras de la Costa Verde, en Lima. Hincamos tablestacas metálicas en la playa para formar una pantalla continua que contiene el terreno y protege la obra frente al oleaje. Los trabajos se realizaron a orillas del mar, con grúas y vibrohincadores propios, y se complementaron con equipos de perforación para la instalación de anclajes.",
+    year: "2021",
+    services: [
+      "Hincado de tablestacas metálicas",
+      "Contención frente al oleaje",
+      "Perforación para anclajes",
+    ],
+    cover: "/proyectos/tablestacas-costa-verde-2021/1.jpg",
+    gallery: [
+      { src: "/proyectos/tablestacas-costa-verde-2021/1.jpg", pie: "Frente de trabajo en la Costa Verde, con la costa de Lima al fondo" },
+      { src: "/proyectos/tablestacas-costa-verde-2021/2.jpg", pie: "Hincado de tablestacas con vibrohincador y grúa SANY junto al mar" },
+      { src: "/proyectos/tablestacas-costa-verde-2021/3.jpg", pie: "Pantalla de tablestacas metálicas ya hincada a lo largo de la playa" },
+    ],
+  },
   {
     slug: "tablestacas-sauce-tarapoto-2026",
     title: "Tablestacas – Sauce, Tarapoto", // 👉 agregar el nombre de la obra si lo tiene
@@ -427,89 +406,8 @@ export const projects: Project[] = [
       { src: "/proyectos/portuaria-la-pastora-jcq-2023/2.jpg", pie: "Pilotes de acero verticales e inclinados que dan estabilidad a la estructura" },
     ],
   },
-  {
-    slug: "portuaria-muelle-santa-enma-paita-2002",
-    title: "Muelle Santa Enma – Paita",
-    category: "portuarias",
-    location: "Paita, Piura, Perú",
-    summary:
-      "Construcción del Muelle Santa Enma, una plataforma sobre pilotes que se adentra en el mar de Paita.",
-    // 👉 Revisar con el área técnica: cliente, longitud del muelle, número y tipo de pilotes, etc.
-    description:
-      "Entre 2000 y 2002 participamos en la construcción del Muelle Santa Enma, en Paita, Piura. El muelle es una plataforma de concreto sobre pilotes que se adentra en el mar y termina en una zona de atraque para embarcaciones. La obra implicó trabajar en ambiente marino, con equipos y personal especializado en cimentaciones profundas y obras portuarias.",
-    year: "2000 – 2002",
-    services: [
-      "Construcción de muelle sobre pilotes",
-      "Cimentación en ambiente marino",
-      "Plataforma de atraque",
-    ],
-    cover: "/proyectos/portuaria-muelle-santa-enma-paita-2002/1.jpg",
-    gallery: ["/proyectos/portuaria-muelle-santa-enma-paita-2002/1.jpg"],
-  },
-    {
-    slug: "portuaria-muelle-armada-ecuador-2006",
-    title: "Muelle de la Armada del Ecuador",
-    category: "portuarias",
-    location: "Ecuador", // 👉 agregar la ciudad
-    summary:
-      "Construcción de un muelle sobre pilotes para la Armada del Ecuador (Ecuadorian Navy Pier).",
-    // 👉 Revisar con el área técnica: ciudad, longitud del muelle, número y tipo de pilotes, etc.
-    description:
-      "Entre 2005 y 2006 participamos en la construcción del muelle de la Armada del Ecuador (Ecuadorian Navy Pier). El muelle es una pasarela de concreto sobre pilotes que se adentra en el agua y termina en una plataforma de atraque. Fue uno de nuestros primeros proyectos fuera del Perú y demostró nuestra capacidad de llevar equipos y personal especializado a obras portuarias en otros países.",
-    year: "2005 – 2006",
-    services: [
-      "Construcción de muelle sobre pilotes",
-      "Cimentación en ambiente marino",
-      "Proyecto internacional",
-    ],
-    cover: "/proyectos/portuaria-muelle-armada-ecuador-2006/1.jpg",
-    gallery: [
-      "/proyectos/portuaria-muelle-armada-ecuador-2006/1.jpg",
-      "/proyectos/portuaria-muelle-armada-ecuador-2006/2.jpg",
-    ],
-  },
-    {
-    slug: "portuaria-puerto-hondo-ulyseas-ecuador-2006",
-    title: "Muelle Puerto Hondo – Ulyseas",
-    category: "portuarias",
-    location: "Puerto Hondo, Guayaquil, Ecuador", // 👉 confirmar la ubicación
-    summary:
-      "Construcción de un muelle sobre pilotes con defensas de atraque en Puerto Hondo, Ecuador.",
-    // 👉 Revisar con el área técnica: cliente (Ulyseas), longitud del muelle, número y tipo de pilotes, etc.
-    description:
-      "Entre 2005 y 2006 participamos en la construcción del muelle de Puerto Hondo para Ulyseas, en Ecuador. El muelle es una plataforma de concreto sobre pilotes, rodeada de manglares, con plataformas de atraque equipadas con defensas para recibir embarcaciones. La obra implicó trabajar en ambiente marino, con equipos y personal especializado en cimentaciones profundas.",
-    year: "2005 – 2006",
-    services: [
-      "Construcción de muelle sobre pilotes",
-      "Plataformas de atraque con defensas",
-      "Proyecto internacional",
-    ],
-    cover: "/proyectos/portuaria-puerto-hondo-ulyseas-ecuador-2006/1.jpg",
-    gallery: ["/proyectos/portuaria-puerto-hondo-ulyseas-ecuador-2006/1.jpg"],
-  },
-    {
-    slug: "portuaria-muelle-juan-pablo-quay-bayovar-2005",
-    title: "Muelle Multipropósito Juan Pablo Quay – Bayóvar",
-    category: "portuarias",
-    location: "Bayóvar, Sechura, Piura, Perú",
-    summary:
-      "Construcción del Muelle Multipropósito Juan Pablo Quay, con faja transportadora para el embarque de minerales en Bayóvar.",
-    // 👉 Revisar con el área técnica: cliente, longitud del muelle, número y tipo de pilotes, etc.
-    description:
-      "En 2005 participamos en la construcción del Muelle Multipropósito Juan Pablo Quay, en Bayóvar, Piura. El muelle es una plataforma de concreto sobre pilotes que se adentra en el mar y sostiene una faja transportadora cubierta, que lleva el mineral desde la costa hasta la zona de atraque para cargarlo en las embarcaciones. La obra implicó trabajar en ambiente marino, con equipos y personal especializado en cimentaciones profundas y obras portuarias.",
-    year: "2005",
-    services: [
-      "Construcción de muelle sobre pilotes",
-      "Soporte para faja transportadora",
-      "Plataforma de atraque y embarque",
-    ],
-    cover: "/proyectos/portuaria-muelle-juan-pablo-quay-bayovar-2005/1.jpg",
-    gallery: [
-      "/proyectos/portuaria-muelle-juan-pablo-quay-bayovar-2005/1.jpg",
-      "/proyectos/portuaria-muelle-juan-pablo-quay-bayovar-2005/2.jpg",
-      "/proyectos/portuaria-muelle-juan-pablo-quay-bayovar-2005/3.jpg",
-    ],
-  },
+ 
+   
     {
     slug: "portuaria-terminal-maritimo-ilo-2009",
     title: "Terminal Marítimo – Ilo",
@@ -533,29 +431,7 @@ export const projects: Project[] = [
       "/proyectos/portuaria-terminal-maritimo-ilo-2009/3.jpg",
     ],
   },
-    {
-    slug: "portuaria-muelle-caleta-la-cruz-tumbes-2011",
-    title: "Muelle Caleta La Cruz – Tumbes",
-    category: "portuarias",
-    location: "Caleta La Cruz, Tumbes, Perú",
-    summary:
-      "Construcción del muelle de Caleta La Cruz, una plataforma de concreto sobre pilotes para embarcaciones pesqueras en Tumbes.",
-    // 👉 Revisar con el área técnica: cliente, longitud del muelle, número y tipo de pilotes, etc.
-    description:
-      "En 2011 construimos el muelle de Caleta La Cruz, en Tumbes. El muelle es una pasarela y plataforma de concreto sobre pilotes que se adentra en el mar, equipada con bitas de amarre para recibir embarcaciones pesqueras. Los trabajos se realizaron sobre el agua con grúas propias, montadas en la misma estructura conforme avanzaba la obra.",
-    year: "2011",
-    services: [
-      "Construcción de muelle sobre pilotes",
-      "Plataforma de atraque con bitas",
-      "Trabajos con grúas sobre el muelle",
-    ],
-    cover: "/proyectos/portuaria-muelle-caleta-la-cruz-tumbes-2011/1.jpg",
-    gallery: [
-      "/proyectos/portuaria-muelle-caleta-la-cruz-tumbes-2011/1.jpg",
-      "/proyectos/portuaria-muelle-caleta-la-cruz-tumbes-2011/3.jpg",
-      "/proyectos/portuaria-muelle-caleta-la-cruz-tumbes-2011/2.jpg",
-    ],
-  },
+    
     {
     slug: "portuaria-muelle-bellavista-cartagena-2011",
     title: "Muelle Bellavista – Cartagena",
