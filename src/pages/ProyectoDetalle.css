@@ -754,3 +754,53 @@
     transition: none;
   }
 }
+/* ---------- Pie de foto en la galería ---------- */
+.pd-galeria button {
+  position: relative;
+}
+
+.pd-galeria-pie {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 1;
+  padding: 28px 14px 12px;
+  background: linear-gradient(0deg, rgba(37, 60, 127, 0.92), rgba(37, 60, 127, 0));
+  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  color: #FFFFFF;
+  text-align: left;
+  pointer-events: none;
+}
+
+/* ---------- Pie de foto en el visor ---------- */
+.pd-visor-figura {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+}
+
+.pd-visor-figura img {
+  max-width: 100%;
+  max-height: calc(100vh - 190px);
+  border-radius: 10px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.4);
+  object-fit: contain;
+}
+
+.pd-visor-figura figcaption {
+  max-width: 70ch;
+  font-family: "Barlow", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: #FFFFFF;
+  text-align: center;
+}

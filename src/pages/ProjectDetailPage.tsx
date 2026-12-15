@@ -93,8 +93,9 @@ function ProjectDetailPage() {
   const [abierta, setAbierta] = useState<number | null>(null);
   const [inicioToque, setInicioToque] = useState<number | null>(null);
 
-  const fotos = proyecto?.gallery?.length ? proyecto.gallery : proyecto ? [proyecto.cover] : [];
-
+  const fotos = (
+    proyecto?.gallery?.length ? proyecto.gallery : proyecto ? [proyecto.cover] : []
+  ).map((f) => (typeof f === "string" ? { src: f, pie: "" } : f));
   const cerrar = useCallback(() => setAbierta(null), []);
   const mover = useCallback(
     (paso: number) =>
@@ -263,21 +264,24 @@ function ProjectDetailPage() {
             <p className="pd-kicker" translate="no">{t.galeria}</p>
             <h2 className="pd-titulo" translate="no">{t.galeriaTexto}</h2>
 
-            <ul className={`pd-galeria pd-galeria-${Math.min(fotos.length, 4)}`}>
+                        <ul className={`pd-galeria pd-galeria-${Math.min(fotos.length, 4)}`}>
               {fotos.map((foto, i) => (
-                <li key={foto + i}>
+                <li key={foto.src + i}>
                   <button
                     type="button"
                     onClick={() => setAbierta(i)}
-                    aria-label={`${proyecto.title}, ${t.foto} ${i + 1} / ${fotos.length}`}
+                    aria-label={`${proyecto.title}, ${t.foto} ${i + 1} / ${fotos.length}${
+                      foto.pie ? `: ${foto.pie}` : ""
+                    }`}
                   >
-                    <img src={foto} alt="" loading="lazy" />
+                    <img src={foto.src} alt={foto.pie} loading="lazy" />
                     <span className="pd-galeria-zoom" aria-hidden="true">
                       <svg viewBox="0 0 24 24">
                         <circle cx="11" cy="11" r="7" />
                         <path d="m20 20-3.5-3.5M11 8v6M8 11h6" />
                       </svg>
                     </span>
+                    {foto.pie && <span className="pd-galeria-pie">{foto.pie}</span>}
                   </button>
                 </li>
               ))}
@@ -342,11 +346,13 @@ function ProjectDetailPage() {
             setInicioToque(null);
           }}
         >
-          <img
-            src={fotos[abierta]}
-            alt={`${proyecto.title}, ${t.foto} ${abierta + 1}`}
-            onClick={(e) => e.stopPropagation()}
-          />
+                    <figure className="pd-visor-figura" onClick={(e) => e.stopPropagation()}>
+            <img
+              src={fotos[abierta].src}
+              alt={fotos[abierta].pie || `${proyecto.title}, ${t.foto} ${abierta + 1}`}
+            />
+            {fotos[abierta].pie && <figcaption>{fotos[abierta].pie}</figcaption>}
+          </figure>
 
           <button
             type="button"
